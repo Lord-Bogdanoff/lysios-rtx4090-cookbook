@@ -53,12 +53,12 @@ Place `seppia.exe` in a dedicated versioned directory alongside the prior releas
   backups\                             <-- Optional Scheduled Task rollback snapshot
     previous-task-action.json
   runtimes\
-    seppia-v050-round12\bin\           <-- Kept intact for instant rollback
+    seppia-v050-round12\bin\           <-- Kept intact for instant rollback (B=8 control)
       seppia.exe
       cudart64_12.dll
       cublas64_12.dll
       cublasLt64_12.dll
-    seppia-v050-round13\bin\           <-- Parallel Round 13 release directory
+    seppia-v050-round13\bin\           <-- Parallel adaptive B=16 release directory
       seppia.exe
       cudart64_12.dll
       cublas64_12.dll
@@ -111,7 +111,7 @@ $appRoot = "C:\llm-runtime"
 
 ### Environment Variables (`lysios-131072-fp8-r13`)
 ```powershell
-# Recurrent-depth loop adapter & loop-breaker defaults (shared with Round 12)
+# Recurrent-depth loop adapter & loop-breaker defaults
 $env:SEPPIA_LOOP_ADAPTER        = "<APP_ROOT>\adapters\loop-adapter\loop_adapter_mlx.safetensors"
 $env:SEPPIA_LOOP_DEPTH          = "1"
 $env:SEPPIA_LOOP_HIGH_DEPTH     = "1"
@@ -119,7 +119,7 @@ $env:SEPPIA_LOOP_AUTO_EFFORT    = "1"
 $env:SEPPIA_DEFAULT_LOOP_BREAK  = "1"
 $env:SEPPIA_VERIFY_THRESHOLD    = "0.25"
 
-# Round 13 width-invariant exactness + Tensor-Core B=16 drafter + async overlap
+# Width-invariant 0-ULP exactness + Tensor-Core B=16 drafter + async overlap
 $env:SEPPIA_EXACT_WIDE          = "1"
 $env:SEPPIA_FAST_EXACT_DOWN     = "1"
 $env:SEPPIA_FAST_EXACT_LMHEAD   = "1"
@@ -132,7 +132,7 @@ $env:SEPPIA_HIST_MAX_K          = "15"
 $env:SEPPIA_DFLASH_TC           = "1"
 $env:SEPPIA_DFLASH_BLOCK_SIZE   = "16"
 
-# Stage 8C burst-gated B=16 + bucketed sparse CUDA-graph ladder + calibrated 16-slot Dinkelbach
+# Burst-gated B=16 + bucketed sparse CUDA-graph ladder + calibrated 16-slot Dinkelbach
 $env:SEPPIA_DFLASH_ADAPTIVE_B16 = "3"
 $env:SEPPIA_SPARSE_WIDTHS       = "1"
 $env:SEPPIA_VERIFY_MODE         = "hybridspec"
@@ -161,8 +161,8 @@ See [`scripts/promote_profile_template.ps1`](scripts/promote_profile_template.ps
      python .\scripts\verify_endpoint.py --endpoint http://127.0.0.1:8080 --model qwen4-35b-a3b --expected-ctx 131072
      ```
    - Add `--verify-wide-spec` for optional observational Seppia `/v1/stats` telemetry on a synthetic 12K-token retrieval prompt. It requires well-formed `/v1/stats` records, an idle queue, and the expected retrieval output, and records `last_request.spec_tokens_per_round` (`tau`): `tau > 8.0` provides behavioral evidence of wider (`B > 8`) speculation on that request, whereas `tau <= 8.0` is reported as inconclusive for profile identity rather than a release failure (since whole-request average `tau` depends on prompt and reasoning acceptance). Verify exact profile identity via the Scheduled Task binary SHA-256 and configured `[User]` `SEPPIA_*` environment variables.
-4. **One-Command Reversible Rollback to Round 12**:
-   - Switch cleanly back to the preserved Round 12 binary and clear all Round 13 extra `[User]` environment variables:
+4. **One-Command Reversible Rollback (`lysios-131072-fp8-r12`)**:
+   - Switch cleanly back to the preserved `B=8` rollback binary and clear all adaptive `B=16` `[User]` environment variables:
      ```powershell
      $env:LYSIOS_APP_ROOT = "<APP_ROOT>"
      powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\promote_profile_template.ps1 -Profile lysios-131072-fp8-r12

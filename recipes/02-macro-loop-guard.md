@@ -4,7 +4,7 @@
 
 Long-CoT reasoning models—especially with recurrent depth enabled—occasionally fall into **paragraph-scale repetition spirals**, repeating `600–3,000`-token derivation blocks verbatim until hitting the 131K context limit:
 
-- Always-on `DRY` repetition penalties (`DRY = 0.8` tested in Round 11) corrupt valid Python syntax and bloat healthy traces.
+- Always-on `DRY` repetition penalties (`DRY = 0.8`) corrupt valid Python syntax and bloat healthy traces.
 - Short-window loop detectors (`256–512` tokens) completely miss macro-paragraph cycles (for example, `arc193_a` hit `71.73%` 8-gram repetition under a 512-token detector).
 
 ## Mechanism
@@ -25,11 +25,11 @@ $env:SEPPIA_DEFAULT_LOOP_BREAK = "1"
 
 Can also be overridden per request via `"loop_break": true | false`. For OpenAI-compatible servers that lack an in-engine loop guard, [`../workflows/qwen4_cookbook/client.py`](../workflows/qwen4_cookbook/client.py) provides a client-side streaming fallback (`chat_stream_uncapped(..., client_loop_break=True)`).
 
-## Measured Impact (Rounds 11 Development Slices)
+## Measured Impact (Unseen Development Slices)
 
 - **Unseen LiveCodeBench v6 Hard development slice (`n = 12`, AtCoder Hard)**:
   - Runaway spirals / timeouts dropped from **`6/12 (50%)` to `0/12 (0%)`**.
   - Macro-paragraph repetition (`rep8`) collapsed on `abc389_e` (`43.47% → 1.42%`), `abc393_e` (`84.12% → 1.19%`), and `arc193_a` (`71.73% → 1.88%`).
-- **Uncapped AIME 2026 + GPQA-Diamond slice (`n = 30`, Round 11 `high` arm)**: mean `rep8` stayed at **`0.60%`**.
+- **Uncapped AIME 2026 + GPQA-Diamond slice (`n = 30`, `40L high` arm)**: mean `rep8` stayed at **`0.60%`**.
 
-*(Note: LiveCodeBench v6 Hard `n=12` and AIME/GPQA `n=30` are Rounds 11–12 unseen development slices rather than full Round 13 leaderboard suites; see [`../RESULTS_AND_ABLATIONS.md`](../RESULTS_AND_ABLATIONS.md) and [`../PUBLIC_BENCHMARKS.md`](../PUBLIC_BENCHMARKS.md).)*
+*(Note: LiveCodeBench v6 Hard `n=12` and AIME/GPQA `n=30` are smaller unseen development slices rather than full public leaderboard suites; see [`../RESULTS_AND_ABLATIONS.md`](../RESULTS_AND_ABLATIONS.md) and [`../PUBLIC_BENCHMARKS.md`](../PUBLIC_BENCHMARKS.md).)*

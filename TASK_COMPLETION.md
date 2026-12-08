@@ -23,24 +23,24 @@ For each arm, total time sums serial client elapsed times across every attempt, 
 
 | Workflow comparison | Baseline time | Workflow time | Speedup | Correct answers |
 | --- | ---: | ---: | ---: | --- |
-| Round 13 full context vs two-hop BM25 retrieval | 92.0 s | 16.7 s | 5.51× | 12/12 in each arm |
-| Round 10 text reasoning vs Round 11 Python-assisted reasoning | 1,178.7 s | 416.8 s | 2.83× | 26/30 in each arm |
+| Full context vs. two-hop BM25 retrieval | 92.0 s | 16.7 s | 5.51× | 12/12 in each arm |
+| Text-only reasoning vs. Python-assisted reasoning | 1,178.7 s | 416.8 s | 2.83× | 26/30 in each arm |
 
-## Round 13 long-context retrieval
+## Long-context retrieval workflow
 
 The benchmark used 12 deterministic synthetic tasks about policy revisions, cross-document arithmetic, and repository bug localization. Both arms used the same live RTX 4090 build, question, and quote-first instruction. The baseline sent the complete document. The retrieval arm ranked sections locally, expanded identifiers in a second hop, and sent up to 14 excerpts. The request timer included that client preparation. The run used one request at a time, temperature 0, seed `20261205`, and no explicit completion cap.
 
 Treatment order alternated by task, with six tasks starting in each arm. Timing covers each attempt. Scoring checked final answers against fixed exact answers. Full-context prompts ranged from 79,165 to 121,623 tokens. Retrieved prompts ranged from 1,488 to 1,795 tokens. The server reported zero reused prompt tokens in all 24 runs. Median time fell from 7.47 s to 1.55 s. The measured accuracy applies to these synthetic tasks. [Task completion ledger](ledgers/task_completion.json)
 
-The retrieval workflow runs in the client. You can reproduce the synthetic comparison on the local Round 13 service from the cookbook root.
+The retrieval workflow runs in the client. You can reproduce the synthetic comparison on the local service from the cookbook root.
 
 ```powershell
 python .\public-benchmark\recognized\run_long_context_workflow.py workflow-cases.jsonl workflow-measured.json
 ```
 
-## Prior reasoning comparison
+## Python-assisted reasoning workflow
 
-This earlier comparison used the same 30 tasks from AIME 2026 and GPQA Diamond on the RTX 4090. Round 10 used a text-only baseline. Round 11 gave the model an opt-in Python tool, and the reported wall time included tool calls. The comparison changed both the runtime release and the workflow. Median case time was 5.3 s and 5.2 s, respectively. The batch gain reflects the shorter tail of difficult requests. The two arms matched in total correct answers.
+This earlier comparison used the same 30 tasks from AIME 2026 and GPQA Diamond on the RTX 4090. The baseline arm used a text-only runtime (`Round 10` in the ledger). The assisted arm ran on the updated runtime (`Round 11` in the ledger) with an opt-in Python tool, and reported wall time included tool calls. The comparison changed both the runtime release and the workflow. Median case time was 5.3 s and 5.2 s, respectively. The batch gain reflects the shorter tail of difficult requests. The two arms matched in total correct answers.
 
 ## Regenerate the capability graphic
 

@@ -1,4 +1,4 @@
-# Public benchmark results for Lysios Round 13
+# Public benchmark results for Lysios (`lysios-131072-fp8-r13`)
 
 Measured on the deployed `lysios-131072-fp8-r13` profile on December 8, 2026, with one 24 GB RTX 4090 on native Windows. The service used the pinned Lysios `UD-IQ4_XS` weights, FP8 KV at 131,072 context, the stock DFlash2 drafter with adaptive `B=16`, and the production loop adapter. The listener executable SHA-256 was `34059ee451ef137d1bee191b365085d646cb7925090e48b91edcbf467a8fd8aa`. [Model and runtime provenance](PROVENANCE.md)
 

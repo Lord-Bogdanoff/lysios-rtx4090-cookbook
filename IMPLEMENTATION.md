@@ -1,6 +1,6 @@
 # Full-Stack Engineering Implementation Specification
 
-This document specifies the memory-budget, kernel, speculative-control, and runtime-guard mechanisms built across the Lysios single-RTX-4090 optimization campaign (Rounds 9–13), culminating in the live native Windows **`lysios-131072-fp8-r13`** profile. It contains **no upstream Seppia source code** so readers can audit, study, or re-implement every technique independently while respecting upstream licensing boundaries (see [`PROVENANCE.md`](PROVENANCE.md) and [`NOTICE.md`](NOTICE.md)).
+This document specifies the memory-budget, kernel, speculative-control, and runtime-guard mechanisms behind the Lysios single-RTX-4090 release (`lysios-131072-fp8-r13`). It contains **no upstream Seppia source code** so readers can audit, study, or re-implement every technique independently while respecting upstream licensing boundaries (see [`PROVENANCE.md`](PROVENANCE.md) and [`NOTICE.md`](NOTICE.md)).
 
 ---
 
@@ -55,7 +55,7 @@ For stochastic modes (`temperature > 0`, `1 <= top_k <= 20`), inspired by [`sate
 
 Standard multi-row (`M > 1`) GEMV, MoE, and sparse-attention kernels typically reorder floating-point reductions relative to serial (`M = 1`) decode—for example by quantizing activations to `q8_1`/`dp4a` only at `M > 1`, switching warp-reduction trees at `M >= 4`, or dropping sparse-attention block scorers onto scalar fallbacks. On 35B hybrid linear-attention + fine-grained MoE models, even a `1`-ULP router or logit shift flips near-tie expert selections and causes greedy outputs to diverge from serial `M = 1` decode.
 
-Round 13 enforces **`0`-ULP width invariance (`M = 1..16` bit-identical to `M = 1`)** without sacrificing `cp.async` pipelining:
+The release enforces **`0`-ULP width invariance (`M = 1..16` bit-identical to `M = 1`)** without sacrificing `cp.async` pipelining:
 
 1. **128-Bit Slot-Bitmask MoE Projections (`SEPPIA_FAST_EXACT_DOWN=1`, `M = 1..16`)**:
    - Mixed-quant GGUFs (`UD-IQ4_XS`) store routed `ffn_down_exps` in `Q4_K`/`Q5_K` and `ffn_gate_exps`/`ffn_up_exps` in `IQ4_XS`.
@@ -88,9 +88,9 @@ Inspecting `RadixArk/Qwen4-35B-A3B-Dflash2` (`model.safetensors`) reveals a **wi
 ## 7. Burst-Gated `B = 16` (`ADAPTIVE_B16=3`) + Calibrated 16-Slot Dinkelbach Policy
 
 ### Why Always-Wide `B = 16` Regresses Low-Acceptance Prose
-Even with `214 us` Tensor-Core linear layers, running a 16-token parallel draft pass (`draft_us ~ 858 us`) on every round of low-acceptance creative/analytical prose ($\tau \approx 2.0\text{–}2.5$) pays `~60 us/round` more than an 8-token draft pass (`draft_us ~ 796 us`) for slots `8..15` that are immediately truncated by the adaptive width selector. In Stage 8B, always-wide `B = 16` cost `-0.7%` to `-2.1%` on prose workloads.
+Even with `214 us` Tensor-Core linear layers, running a 16-token parallel draft pass (`draft_us ~ 858 us`) on every round of low-acceptance creative/analytical prose ($\tau \approx 2.0\text{–}2.5$) pays `~60 us/round` more than an 8-token draft pass (`draft_us ~ 796 us`) for slots `8..15` that are immediately truncated by the adaptive width selector. In controlled ablations, always-wide `B = 16` drafting cost `-0.7%` to `-2.1%` on prose workloads.
 
-### Stage 8C Solution: Two-State Burst Gate (`SEPPIA_DFLASH_ADAPTIVE_B16=3`)
+### Two-State Burst Gate (`SEPPIA_DFLASH_ADAPTIVE_B16=3`)
 
 Let $r_{\text{prev}}$ denote the number of committed tokens (`accepted + 1`) on the previous speculative round (`commit_rows` in the drafter):
 
@@ -132,14 +132,14 @@ Raw top-1 softmax confidence $c_i \in (0, 1]$ from a 65K shortlist head systemat
 
 ## 9. Experimental / Non-Deployed Engine Paths & Open R&D Leads
 
-The Round 13 codebase and parallel R&D branches also explored several additional techniques that are **not enabled in `lysios-131072-fp8-r13`** (documented here so readers can evaluate them separately):
+Several additional optimizations and experimental leads are **not enabled in `lysios-131072-fp8-r13`** (documented here so readers can evaluate them separately):
 
-- **Opt-In Flags Kept Disabled in Round 13 Production**:
+- **Opt-In Engine Flags Kept Disabled by Default**:
   - `SEPPIA_FUSED_GREEDY_HEAD=1`: Fused device argmax over `248,320` BF16 target logits (`< 0.1%` round delta, `~15–20 µs` saved on a `7.3 ms` round; must bypass whenever `T > 0` or repetition penalties are active).
   - `SEPPIA_UVA_PLE=1` / `SEPPIA_DIRECT_VERIFY=1`: Experimental zero-copy GPU UVA gather (`ple_uva_gather`) for pinned host `Q5_K` PLE rows instead of host-side copy staging.
-- **Experimental Lab R&D Leads (Separate Development Branch, Not Promoted to Round 13)**:
-  - **SM89 `L2::evict_first` PTX Emission**: Ensuring streaming weight paths emit SM89 `L2::evict_first` descriptors (`-0.22 ms/round` lossless in isolated lab testing).
-  - **Live FP32 GDN State `.cs` Cache-Hint Audit**: SASS inspection showed the 60 MiB live FP32 GDN state (not just the 210 MiB cold FP16 rollback snapshots) using `.cs` evict-first loads/stores—an open lossless optimization lead (`~0.10–0.13 ms/round` estimated potential, untested in Round 13).
+- **Experimental R&D Leads (Not Shipped in `lysios-131072-fp8-r13`)**:
+  - **SM89 `L2::evict_first` PTX Emission**: Ensuring streaming weight paths emit SM89 `L2::evict_first` descriptors (`-0.22 ms/round` lossless in isolated profiling).
+  - **Live FP32 GDN State `.cs` Cache-Hint Audit**: SASS inspection showed the 60 MiB live FP32 GDN state (not just the 210 MiB cold FP16 rollback snapshots) using `.cs` evict-first loads/stores—an open lossless optimization lead (`~0.10–0.13 ms/round` estimated potential, not included in `lysios-131072-fp8-r13`).
   - **Full-Vocab Soft-KL DFlash2 Distillation**: Training DFlash2 on non-templated real prompts against Lysios's full `248,320`-row probability distribution (`kd_temp=1.0`, `KL=0.85`) improved sampled `T=1, top_k=20` lab throughput without touching target weights (`lysios-131072-fp8-r13` deliberately ships 100% public stock DFlash2 weights instead).
 
 ---

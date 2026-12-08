@@ -16,7 +16,7 @@ Running a looped-depth model (`T = 3`, 72 effective layers) permanently halves d
 3. **Decoupling Recurrent Depth from the `xhigh` Chat Template**:
    - When `SEPPIA_LOOP_AUTO_EFFORT=1` and a client sends `reasoning_effort: "xhigh"` or `"max"` (or numeric `>= 0.8`), the server sets `loop_depth = 3` (`72L`) **and** normalizes `chat_opts.reasoning_effort` to `"high"` before rendering the chat template.
    - Alternatively, clients can send `{"reasoning_effort": "high", "loop_depth": 3}` explicitly (used by [`../workflows/qwen4_cookbook/diffcluster.py`](../workflows/qwen4_cookbook/diffcluster.py)).
-   - On an unseen LiveCodeBench v6 Hard development trace (`abc389_e`, Round 12), decoupling `72L` from the raw `xhigh` template cut trace length from `101.8K` failed tokens down to `29.4K` tokens (`42/42` tests passing).
+   - On an unseen LiveCodeBench v6 Hard development trace (`abc389_e`), decoupling `72L` from the raw `xhigh` template cut trace length from `101.8K` failed tokens down to `29.4K` tokens (`42/42` tests passing).
 
 ## Configuration
 
@@ -27,10 +27,10 @@ $env:SEPPIA_LOOP_HIGH_DEPTH  = "1"
 $env:SEPPIA_LOOP_AUTO_EFFORT = "1"
 ```
 
-- **Fast `40L` path**: `"reasoning_effort": "high"` (Round 13 pooled decode up to `539.97 tok/s` across the 12-workload suite; up to `748.1 tok/s` mean on HumanEval).
+- **Fast `40L` path**: `"reasoning_effort": "high"` (pooled decode `539.97 tok/s` across the 12-workload suite; `748.1 tok/s` mean on HumanEval).
 - **Deep `72L` path (crisp template)**: `"reasoning_effort": "xhigh"` or `{"reasoning_effort": "high", "loop_depth": 3}`.
 
 ## Pitfalls
 
-- **Avoid `loop_depth = 2` (`56L`) on `mlx_t3`**: `mlx_t3` was trained for 3 passes; in Round 11 measurements, `depth = 2` lowered DFlash2 acceptance and ran slower (`228 tok/s`) than `depth = 3` (`346 tok/s`).
+- **Avoid `loop_depth = 2` (`56L`) on `mlx_t3`**: `mlx_t3` was trained for 3 passes; in controlled measurements, `depth = 2` lowered DFlash2 acceptance and ran slower (`228 tok/s`) than `depth = 3` (`346 tok/s`).
 - **Scratch arena sizing**: Always measure `emit_decode_full` with `max_depth` active during `allocate_scratch()`, otherwise `72L` decode overflows the bump arena by ~262 KB.

@@ -18,13 +18,13 @@ On hard algorithmic problems, passing 2–3 public samples is a weak filter—su
    - Escalate to `K2` / `K3` (`72L` with orthogonal algorithmic hints) if not yet oracle-verified.
    - Run all public-passing candidates on all `small + edge` inputs, cluster by exact output vector, and whenever top distinct candidates disagree on a valid input, invoke a **`72L` Differential Arbiter** given both candidates and the exact disagreeing input.
 
-## Measured Rounds 11–12 Slice Results
+## Measured Development Slice Results
 
-> **Scope note:** Measured blind to private tests on an **unseen LiveCodeBench v6 Hard development slice (`n = 12` AtCoder Hard problems, `469` hidden tests, offline bubblewrap sandbox)** in Rounds 11–12 (`±8–15 pp` finite-sample variance). See [`../PUBLIC_BENCHMARKS.md`](../PUBLIC_BENCHMARKS.md) for the full Round 13 HumanEval (`154/164`), HumanEval+ (`147/164`), MBPP (`356/378`), and MBPP+ (`283/378`) suites.
+> **Scope note:** Measured blind to private tests on an **unseen LiveCodeBench v6 Hard development slice (`n = 12` AtCoder Hard problems, `469` hidden tests, offline bubblewrap sandbox)** (`±8–15 pp` finite-sample variance). See [`../PUBLIC_BENCHMARKS.md`](../PUBLIC_BENCHMARKS.md) for the full HumanEval (`154/164`), HumanEval+ (`147/164`), MBPP (`356/378`), and MBPP+ (`283/378`) suites.
 
 - **Stock `40L` 1-shot baseline**: `2/12 (16.7%)`, `127/220` tests (6 runaway spirals).
-- **`72L` + 4K Macro-LoopGuard (`OracleSearch-3`, Round 11)**: `7/12 (58.3%)`, `311/469` tests (`0` spirals).
-- **This Recipe (`72L (high+depth3)` + Self-Validated `DiffCluster` + `CE-fix` + `Arbiter`, Round 12)**: **`8/12 (66.7%)`**, **`356/469` tests**, **`8/8 (100.0%)` blind selection efficiency**.
+- **`72L` + 4K Macro-LoopGuard (`OracleSearch-3`)**: `7/12 (58.3%)`, `311/469` tests (`0` spirals).
+- **This Recipe (`72L (high+depth3)` + Self-Validated `DiffCluster` + `CE-fix` + `Arbiter`)**: **`8/12 (66.7%)`**, **`356/469` tests**, **`8/8 (100.0%)` blind selection efficiency**.
 
 ## Usage & Adaptation
 
