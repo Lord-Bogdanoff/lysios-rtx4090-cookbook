@@ -1,0 +1,3021 @@
+{
+  "benchmark": "HumanEval and HumanEval+",
+  "generation": {
+    "date_utc": "2026-12-08",
+    "profile": "lysios-131072-fp8-r13",
+    "gpu": "RTX 4090",
+    "platform": "native Windows",
+    "concurrency": 1,
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "seed": 17,
+    "max_completion_tokens": 16384,
+    "reasoning_mode": "deployed default",
+    "benchmark_prompt_sha256": "2e1c22ff18c19900d6207ccc24d2bfc70c4156c10359d81d0d6728c094073894",
+    "request_runner_sha256": "382ae3f1c4392bf08a9d5058baf57872a843dacc44770b5f5086c7a16b8b4594"
+  },
+  "official_scoring": {
+    "dataset": "HumanEvalPlus-v0.1.10",
+    "dataset_sha256": "42526ec0e7d5f3ee0b06d6ced98f8c8bae3d76519151bfb3d36f79010645bd7f",
+    "evalplus": "0.3.1",
+    "humaneval_pass_at_1": 0.9390243902439024,
+    "humaneval_passed": 154,
+    "humaneval_plus_pass_at_1": 0.8963414634146342,
+    "humaneval_plus_passed": 147,
+    "n": 164,
+    "python": "3.12.3",
+    "samples_sha256": "73ad940266a606a48f79ba6d5bb77a049062958d557a6f0b2cce7d5cbec39da5",
+    "sandbox": {
+      "gid": 65534,
+      "gpu_devices": false,
+      "network_interfaces": [
+        "lo"
+      ],
+      "uid": 65534
+    },
+    "sanitized_samples_sha256": "ca34657cde8d7e9e66c590b8b4112843aa85dda3801c3d8dfbdb81d8e5b22e29"
+  },
+  "timing_summary": {
+    "expected_cases": 164,
+    "recorded_cases": 164,
+    "missing_cases": 0,
+    "completed_requests": 164,
+    "transport_failure_count": 0,
+    "finish_counts": {
+      "stop": 164
+    },
+    "requests_retried": 0,
+    "steady_timing_requests": 164,
+    "prompt_tokens": 32963,
+    "completion_tokens_including_reasoning": 99090,
+    "post_first_timed_tokens": 98926,
+    "decode_s": 151.26154289999977,
+    "pooled_steady_decode_tok_s": 654.006286749308,
+    "per_request_decode_tok_s_median": 751.6862371742458,
+    "per_request_decode_tok_s_p10": 612.0855278014322,
+    "per_request_decode_tok_s_p90": 880.6037067707819,
+    "ttft_s_median": 0.0591178500035312,
+    "ttft_s_p90": 0.06561471999593778,
+    "request_wall_s_sum": 161.0406442999374,
+    "request_wall_s_median": 0.6561231500090798,
+    "request_wall_s_p90": 1.618119619993377,
+    "mean_per_request_decode_tok_s": 748.0506165755853,
+    "mean_per_request_end_to_end_tok_s": 662.0512991726839,
+    "end_to_end_timing_requests": 164
+  },
+  "cases": [
+    {
+      "id": "HumanEval/0",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 183,
+        "completion_tokens": 295,
+        "ttft_s": 0.25469190000148956,
+        "decode_s": 0.3870944999944186,
+        "wall_s": 0.6419579999928828
+      }
+    },
+    {
+      "id": "HumanEval/1",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 175,
+        "completion_tokens": 430,
+        "ttft_s": 0.061320499997236766,
+        "decode_s": 0.5628693000035128,
+        "wall_s": 0.6330052999983309
+      }
+    },
+    {
+      "id": "HumanEval/2",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 144,
+        "completion_tokens": 238,
+        "ttft_s": 0.04231359998811968,
+        "decode_s": 0.3423050000128569,
+        "wall_s": 0.3928216999920551
+      }
+    },
+    {
+      "id": "HumanEval/3",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 178,
+        "completion_tokens": 643,
+        "ttft_s": 0.06678110000211746,
+        "decode_s": 0.9556500999897253,
+        "wall_s": 1.0225899999932153
+      }
+    },
+    {
+      "id": "HumanEval/4",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 177,
+        "completion_tokens": 224,
+        "ttft_s": 0.0606534999969881,
+        "decode_s": 0.2875659999990603,
+        "wall_s": 0.34839040000224486
+      }
+    },
+    {
+      "id": "HumanEval/5",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 153,
+        "completion_tokens": 232,
+        "ttft_s": 0.060921399999642745,
+        "decode_s": 0.3196841000026325,
+        "wall_s": 0.38723310000204947
+      }
+    },
+    {
+      "id": "HumanEval/6",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 173,
+        "completion_tokens": 362,
+        "ttft_s": 0.044144600004074164,
+        "decode_s": 0.44981959999131504,
+        "wall_s": 0.5006416999967769
+      }
+    },
+    {
+      "id": "HumanEval/7",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 153,
+        "completion_tokens": 116,
+        "ttft_s": 0.044328000003588386,
+        "decode_s": 0.1132140999980038,
+        "wall_s": 0.15766690000600647
+      }
+    },
+    {
+      "id": "HumanEval/8",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 175,
+        "completion_tokens": 159,
+        "ttft_s": 0.06256710000161547,
+        "decode_s": 0.15275199999450706,
+        "wall_s": 0.22288970000226982
+      }
+    },
+    {
+      "id": "HumanEval/9",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 159,
+        "completion_tokens": 192,
+        "ttft_s": 0.06125210000027437,
+        "decode_s": 0.2042686000058893,
+        "wall_s": 0.2656472000089707
+      }
+    },
+    {
+      "id": "HumanEval/10",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 209,
+        "completion_tokens": 540,
+        "ttft_s": 0.061654000004637055,
+        "decode_s": 0.7904710000002524,
+        "wall_s": 0.8522658000001684
+      }
+    },
+    {
+      "id": "HumanEval/11",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 142,
+        "completion_tokens": 341,
+        "ttft_s": 0.058724899994558655,
+        "decode_s": 0.46591450000414625,
+        "wall_s": 0.5247719000035431
+      }
+    },
+    {
+      "id": "HumanEval/12",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 164,
+        "completion_tokens": 400,
+        "ttft_s": 0.059279099994455464,
+        "decode_s": 0.48608210000384133,
+        "wall_s": 0.5454981999937445
+      }
+    },
+    {
+      "id": "HumanEval/13",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 130,
+        "completion_tokens": 369,
+        "ttft_s": 0.06009139999514446,
+        "decode_s": 0.5310158000065712,
+        "wall_s": 0.5912787999986904
+      }
+    },
+    {
+      "id": "HumanEval/14",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 117,
+        "completion_tokens": 99,
+        "ttft_s": 0.055503800002043135,
+        "decode_s": 0.11992910000844859,
+        "wall_s": 0.1755750000011176
+      }
+    },
+    {
+      "id": "HumanEval/15",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 129,
+        "completion_tokens": 134,
+        "ttft_s": 0.059776599999167956,
+        "decode_s": 0.17612029999145307,
+        "wall_s": 0.23609799999394454
+      }
+    },
+    {
+      "id": "HumanEval/16",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 128,
+        "completion_tokens": 141,
+        "ttft_s": 0.054918800000450574,
+        "decode_s": 0.1927583000069717,
+        "wall_s": 0.24781369999982417
+      }
+    },
+    {
+      "id": "HumanEval/17",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 233,
+        "completion_tokens": 484,
+        "ttft_s": 0.06426009999995586,
+        "decode_s": 0.7134103999997023,
+        "wall_s": 0.777852700004587
+      }
+    },
+    {
+      "id": "HumanEval/18",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 148,
+        "completion_tokens": 323,
+        "ttft_s": 0.058635199995478615,
+        "decode_s": 0.4203527999925427,
+        "wall_s": 0.48581559999729507
+      }
+    },
+    {
+      "id": "HumanEval/19",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 165,
+        "completion_tokens": 449,
+        "ttft_s": 0.059617699997033924,
+        "decode_s": 0.7044734000082826,
+        "wall_s": 0.7642304000037257
+      }
+    },
+    {
+      "id": "HumanEval/20",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 227,
+        "completion_tokens": 469,
+        "ttft_s": 0.047011500006192364,
+        "decode_s": 0.6081042000005255,
+        "wall_s": 0.6552974000078393
+      }
+    },
+    {
+      "id": "HumanEval/21",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 184,
+        "completion_tokens": 295,
+        "ttft_s": 0.060486599992145784,
+        "decode_s": 0.40943800000241026,
+        "wall_s": 0.47006629999668803
+      }
+    },
+    {
+      "id": "HumanEval/22",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 152,
+        "completion_tokens": 361,
+        "ttft_s": 0.05677910000667907,
+        "decode_s": 0.6529054999991786,
+        "wall_s": 0.7098106000048574
+      }
+    },
+    {
+      "id": "HumanEval/23",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 79,
+        "ttft_s": 0.03960600000573322,
+        "decode_s": 0.09150769999541808,
+        "wall_s": 0.13124270000844263
+      }
+    },
+    {
+      "id": "HumanEval/24",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 110,
+        "completion_tokens": 627,
+        "ttft_s": 0.04001389999757521,
+        "decode_s": 1.1144837000028929,
+        "wall_s": 1.163249999997788
+      }
+    },
+    {
+      "id": "HumanEval/25",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 192,
+        "completion_tokens": 454,
+        "ttft_s": 0.04458110000996385,
+        "decode_s": 0.6282181999995373,
+        "wall_s": 0.6729480000067269
+      }
+    },
+    {
+      "id": "HumanEval/26",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 144,
+        "completion_tokens": 205,
+        "ttft_s": 0.04036509999423288,
+        "decode_s": 0.24312110000755638,
+        "wall_s": 0.2902150000008987
+      }
+    },
+    {
+      "id": "HumanEval/27",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 106,
+        "completion_tokens": 222,
+        "ttft_s": 0.05702769999334123,
+        "decode_s": 0.3490042000048561,
+        "wall_s": 0.40618910000193864
+      }
+    },
+    {
+      "id": "HumanEval/28",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 118,
+        "completion_tokens": 74,
+        "ttft_s": 0.05600870000489522,
+        "decode_s": 0.07406359999731649,
+        "wall_s": 0.130216699995799
+      }
+    },
+    {
+      "id": "HumanEval/29",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 148,
+        "completion_tokens": 111,
+        "ttft_s": 0.05798470000445377,
+        "decode_s": 0.11185499999555759,
+        "wall_s": 0.16997960000298917
+      }
+    },
+    {
+      "id": "HumanEval/30",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 179,
+        "completion_tokens": 179,
+        "ttft_s": 0.04544599998916965,
+        "decode_s": 0.21133330000157002,
+        "wall_s": 0.2569334999861894
+      }
+    },
+    {
+      "id": "HumanEval/31",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 170,
+        "completion_tokens": 274,
+        "ttft_s": 0.05921459999808576,
+        "decode_s": 0.3303864000044996,
+        "wall_s": 0.3959199999953853
+      }
+    },
+    {
+      "id": "HumanEval/32",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 325,
+        "completion_tokens": 4203,
+        "ttft_s": 0.06564489999436773,
+        "decode_s": 8.42435590000241,
+        "wall_s": 8.490200499989442
+      }
+    },
+    {
+      "id": "HumanEval/33",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 211,
+        "completion_tokens": 705,
+        "ttft_s": 0.0656468999950448,
+        "decode_s": 1.0528751000092598,
+        "wall_s": 1.1251882999931695
+      }
+    },
+    {
+      "id": "HumanEval/34",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 135,
+        "completion_tokens": 91,
+        "ttft_s": 0.058713199992780574,
+        "decode_s": 0.10279460001038387,
+        "wall_s": 0.1616344000067329
+      }
+    },
+    {
+      "id": "HumanEval/35",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 146,
+        "completion_tokens": 101,
+        "ttft_s": 0.058641200012061745,
+        "decode_s": 0.10258469999826048,
+        "wall_s": 0.16138380000484176
+      }
+    },
+    {
+      "id": "HumanEval/36",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 144,
+        "completion_tokens": 3910,
+        "ttft_s": 0.043212300006416626,
+        "decode_s": 6.092434299993329,
+        "wall_s": 6.142866399997729
+      }
+    },
+    {
+      "id": "HumanEval/37",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 184,
+        "completion_tokens": 372,
+        "ttft_s": 0.06554429999960121,
+        "decode_s": 0.49677849998988677,
+        "wall_s": 0.5700000999931945
+      }
+    },
+    {
+      "id": "HumanEval/38",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 225,
+        "completion_tokens": 507,
+        "ttft_s": 0.049102000004495494,
+        "decode_s": 0.6173878999979934,
+        "wall_s": 0.6666301999939606
+      }
+    },
+    {
+      "id": "HumanEval/39",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 162,
+        "completion_tokens": 1058,
+        "ttft_s": 0.04417670000111684,
+        "decode_s": 1.5578646999929333,
+        "wall_s": 1.6021794999978738
+      }
+    },
+    {
+      "id": "HumanEval/40",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 223,
+        "completion_tokens": 452,
+        "ttft_s": 0.06260990000737365,
+        "decode_s": 0.5673339000059059,
+        "wall_s": 0.6300762000028044
+      }
+    },
+    {
+      "id": "HumanEval/41",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 212,
+        "completion_tokens": 778,
+        "ttft_s": 0.06156300001021009,
+        "decode_s": 1.4068874999938998,
+        "wall_s": 1.4685849000088638
+      }
+    },
+    {
+      "id": "HumanEval/42",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 174,
+        "completion_tokens": 158,
+        "ttft_s": 0.04465719999279827,
+        "decode_s": 0.1568874000076903,
+        "wall_s": 0.20168280000507366
+      }
+    },
+    {
+      "id": "HumanEval/43",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 221,
+        "completion_tokens": 574,
+        "ttft_s": 0.04559310000331607,
+        "decode_s": 0.8864935000019614,
+        "wall_s": 0.9400521999923512
+      }
+    },
+    {
+      "id": "HumanEval/44",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 162,
+        "completion_tokens": 469,
+        "ttft_s": 0.0602705000055721,
+        "decode_s": 0.5992213999998057,
+        "wall_s": 0.6596373000065796
+      }
+    },
+    {
+      "id": "HumanEval/45",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 100,
+        "ttft_s": 0.04048209999746177,
+        "decode_s": 0.13515750000078697,
+        "wall_s": 0.17578630000934936
+      }
+    },
+    {
+      "id": "HumanEval/46",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 234,
+        "completion_tokens": 537,
+        "ttft_s": 0.046465299994451925,
+        "decode_s": 0.6917014000064228,
+        "wall_s": 0.7460805000009714
+      }
+    },
+    {
+      "id": "HumanEval/47",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 140,
+        "completion_tokens": 1930,
+        "ttft_s": 0.04330859999754466,
+        "decode_s": 3.725646000006236,
+        "wall_s": 3.7691015000018524
+      }
+    },
+    {
+      "id": "HumanEval/48",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 133,
+        "completion_tokens": 165,
+        "ttft_s": 0.05794179999793414,
+        "decode_s": 0.21156640000117477,
+        "wall_s": 0.26967510000395123
+      }
+    },
+    {
+      "id": "HumanEval/49",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 178,
+        "completion_tokens": 441,
+        "ttft_s": 0.061547400007839315,
+        "decode_s": 0.6339234999904875,
+        "wall_s": 0.6956064999976661
+      }
+    },
+    {
+      "id": "HumanEval/50",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 154,
+        "completion_tokens": 241,
+        "ttft_s": 0.06016610001097433,
+        "decode_s": 0.3178786999924341,
+        "wall_s": 0.3782253000099445
+      }
+    },
+    {
+      "id": "HumanEval/51",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 193,
+        "completion_tokens": 847,
+        "ttft_s": 0.05988229998911265,
+        "decode_s": 1.616397900012089,
+        "wall_s": 1.676445799996145
+      }
+    },
+    {
+      "id": "HumanEval/52",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 143,
+        "completion_tokens": 131,
+        "ttft_s": 0.05741229999694042,
+        "decode_s": 0.18352480001340155,
+        "wall_s": 0.24105989999952726
+      }
+    },
+    {
+      "id": "HumanEval/53",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 112,
+        "completion_tokens": 95,
+        "ttft_s": 0.05597830000624526,
+        "decode_s": 0.1143337999965297,
+        "wall_s": 0.17045850001159124
+      }
+    },
+    {
+      "id": "HumanEval/54",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 204,
+        "completion_tokens": 366,
+        "ttft_s": 0.04676090000430122,
+        "decode_s": 0.465364599993336,
+        "wall_s": 0.5122835000074701
+      }
+    },
+    {
+      "id": "HumanEval/55",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 115,
+        "completion_tokens": 255,
+        "ttft_s": 0.056647300007171,
+        "decode_s": 0.3349061999906553,
+        "wall_s": 0.3917154999944614
+      }
+    },
+    {
+      "id": "HumanEval/56",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 154,
+        "completion_tokens": 372,
+        "ttft_s": 0.05807319999439642,
+        "decode_s": 0.5346735000057379,
+        "wall_s": 0.5928981999895768
+      }
+    },
+    {
+      "id": "HumanEval/57",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 151,
+        "completion_tokens": 224,
+        "ttft_s": 0.046294800005853176,
+        "decode_s": 0.2769086000043899,
+        "wall_s": 0.3299217000021599
+      }
+    },
+    {
+      "id": "HumanEval/58",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 184,
+        "completion_tokens": 212,
+        "ttft_s": 0.05964269999822136,
+        "decode_s": 0.29162360000191256,
+        "wall_s": 0.35795900000084657
+      }
+    },
+    {
+      "id": "HumanEval/59",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 128,
+        "completion_tokens": 567,
+        "ttft_s": 0.05639240000164136,
+        "decode_s": 0.7926778999972157,
+        "wall_s": 0.8491909000003943
+      }
+    },
+    {
+      "id": "HumanEval/60",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 166,
+        "completion_tokens": 173,
+        "ttft_s": 0.045586000007460825,
+        "decode_s": 0.217403499991633,
+        "wall_s": 0.2631379999947967
+      }
+    },
+    {
+      "id": "HumanEval/61",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 153,
+        "completion_tokens": 160,
+        "ttft_s": 0.04364910000003874,
+        "decode_s": 0.1562666999961948,
+        "wall_s": 0.20006049999210518
+      }
+    },
+    {
+      "id": "HumanEval/62",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 172,
+        "completion_tokens": 417,
+        "ttft_s": 0.06050620001042262,
+        "decode_s": 0.676370200002566,
+        "wall_s": 0.7370205000042915
+      }
+    },
+    {
+      "id": "HumanEval/63",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 212,
+        "completion_tokens": 834,
+        "ttft_s": 0.046025399991776794,
+        "decode_s": 1.1768076000007568,
+        "wall_s": 1.222991100003128
+      }
+    },
+    {
+      "id": "HumanEval/64",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 190,
+        "completion_tokens": 599,
+        "ttft_s": 0.061855399995693006,
+        "decode_s": 0.9047792000055779,
+        "wall_s": 0.9668363999953726
+      }
+    },
+    {
+      "id": "HumanEval/65",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 148,
+        "completion_tokens": 412,
+        "ttft_s": 0.05943419999675825,
+        "decode_s": 0.5860685999941779,
+        "wall_s": 0.645628599988413
+      }
+    },
+    {
+      "id": "HumanEval/66",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 179,
+        "completion_tokens": 584,
+        "ttft_s": 0.04765150000457652,
+        "decode_s": 0.9620981000043685,
+        "wall_s": 1.0099135000054957
+      }
+    },
+    {
+      "id": "HumanEval/67",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 285,
+        "completion_tokens": 586,
+        "ttft_s": 0.0643329000013182,
+        "decode_s": 0.8007816000026651,
+        "wall_s": 0.8652667999995174
+      }
+    },
+    {
+      "id": "HumanEval/68",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 392,
+        "completion_tokens": 447,
+        "ttft_s": 0.07268490000569727,
+        "decode_s": 0.4781472000031499,
+        "wall_s": 0.5510025000112364
+      }
+    },
+    {
+      "id": "HumanEval/69",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 225,
+        "completion_tokens": 361,
+        "ttft_s": 0.06600939999043476,
+        "decode_s": 0.4582817000045907,
+        "wall_s": 0.524434699997073
+      }
+    },
+    {
+      "id": "HumanEval/70",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 188,
+        "completion_tokens": 627,
+        "ttft_s": 0.06078539999725763,
+        "decode_s": 0.8228424000117229,
+        "wall_s": 0.8837829999974929
+      }
+    },
+    {
+      "id": "HumanEval/71",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 182,
+        "completion_tokens": 403,
+        "ttft_s": 0.06072649999987334,
+        "decode_s": 0.47076080000260845,
+        "wall_s": 0.5381292999954894
+      }
+    },
+    {
+      "id": "HumanEval/72",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 294,
+        "completion_tokens": 320,
+        "ttft_s": 0.06460179999703541,
+        "decode_s": 0.3803503999952227,
+        "wall_s": 0.4451068999915151
+      }
+    },
+    {
+      "id": "HumanEval/73",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 216,
+        "completion_tokens": 457,
+        "ttft_s": 0.0517859999963548,
+        "decode_s": 0.5140523000009125,
+        "wall_s": 0.5725653999979841
+      }
+    },
+    {
+      "id": "HumanEval/74",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 257,
+        "completion_tokens": 425,
+        "ttft_s": 0.06490959999791812,
+        "decode_s": 0.5394375000032596,
+        "wall_s": 0.6044677999889245
+      }
+    },
+    {
+      "id": "HumanEval/75",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 141,
+        "completion_tokens": 536,
+        "ttft_s": 0.049023900006432086,
+        "decode_s": 0.7234797999990406,
+        "wall_s": 0.7726660000043921
+      }
+    },
+    {
+      "id": "HumanEval/76",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 200,
+        "completion_tokens": 710,
+        "ttft_s": 0.06063950000680052,
+        "decode_s": 0.9844978999899467,
+        "wall_s": 1.0540270000055898
+      }
+    },
+    {
+      "id": "HumanEval/77",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 173,
+        "completion_tokens": 264,
+        "ttft_s": 0.05948589999752585,
+        "decode_s": 0.3533291000057943,
+        "wall_s": 0.4130098000023281
+      }
+    },
+    {
+      "id": "HumanEval/78",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 382,
+        "completion_tokens": 577,
+        "ttft_s": 0.05125499999849126,
+        "decode_s": 0.6246764999959851,
+        "wall_s": 0.6760803000070155
+      }
+    },
+    {
+      "id": "HumanEval/79",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 209,
+        "completion_tokens": 305,
+        "ttft_s": 0.06532769999466836,
+        "decode_s": 0.39045099999930244,
+        "wall_s": 0.45592589999432676
+      }
+    },
+    {
+      "id": "HumanEval/80",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 180,
+        "completion_tokens": 489,
+        "ttft_s": 0.05833549999806564,
+        "decode_s": 0.6185970000078669,
+        "wall_s": 0.6770772000018042
+      }
+    },
+    {
+      "id": "HumanEval/81",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 337,
+        "completion_tokens": 1338,
+        "ttft_s": 0.052148000002489425,
+        "decode_s": 1.789956799999345,
+        "wall_s": 1.842231599992374
+      }
+    },
+    {
+      "id": "HumanEval/82",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 137,
+        "completion_tokens": 341,
+        "ttft_s": 0.04806220000318717,
+        "decode_s": 0.40392170000995975,
+        "wall_s": 0.45212060000631027
+      }
+    },
+    {
+      "id": "HumanEval/83",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 501,
+        "ttft_s": 0.05702800001017749,
+        "decode_s": 0.7414156999875559,
+        "wall_s": 0.7985896000027424
+      }
+    },
+    {
+      "id": "HumanEval/84",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 210,
+        "completion_tokens": 941,
+        "ttft_s": 0.06046249999781139,
+        "decode_s": 1.465163400003803,
+        "wall_s": 1.525764200006961
+      }
+    },
+    {
+      "id": "HumanEval/85",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 112,
+        "completion_tokens": 143,
+        "ttft_s": 0.055469600003561936,
+        "decode_s": 0.17664429999422282,
+        "wall_s": 0.2322489000071073
+      }
+    },
+    {
+      "id": "HumanEval/86",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 194,
+        "completion_tokens": 526,
+        "ttft_s": 0.06110409999382682,
+        "decode_s": 0.8891046999924583,
+        "wall_s": 0.9590692999918247
+      }
+    },
+    {
+      "id": "HumanEval/87",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 331,
+        "completion_tokens": 721,
+        "ttft_s": 0.05071049999969546,
+        "decode_s": 0.8726925999944797,
+        "wall_s": 0.9235415000002831
+      }
+    },
+    {
+      "id": "HumanEval/88",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 270,
+        "completion_tokens": 585,
+        "ttft_s": 0.06823259999509901,
+        "decode_s": 0.757794000004651,
+        "wall_s": 0.834940299988375
+      }
+    },
+    {
+      "id": "HumanEval/89",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 172,
+        "completion_tokens": 814,
+        "ttft_s": 0.05265569999755826,
+        "decode_s": 1.297519400002784,
+        "wall_s": 1.3503421999921557
+      }
+    },
+    {
+      "id": "HumanEval/90",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 184,
+        "completion_tokens": 313,
+        "ttft_s": 0.06132470000011381,
+        "decode_s": 0.41456630000902805,
+        "wall_s": 0.47606939999968745
+      }
+    },
+    {
+      "id": "HumanEval/91",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 169,
+        "completion_tokens": 795,
+        "ttft_s": 0.04493380000349134,
+        "decode_s": 1.3230768999928841,
+        "wall_s": 1.368187800006126
+      }
+    },
+    {
+      "id": "HumanEval/92",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 195,
+        "completion_tokens": 1059,
+        "ttft_s": 0.045654699992155656,
+        "decode_s": 1.8848065000056522,
+        "wall_s": 1.9306028999999398
+      }
+    },
+    {
+      "id": "HumanEval/93",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 171,
+        "completion_tokens": 645,
+        "ttft_s": 0.06172789999982342,
+        "decode_s": 0.9887807999912184,
+        "wall_s": 1.050707499991404
+      }
+    },
+    {
+      "id": "HumanEval/94",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 386,
+        "completion_tokens": 1734,
+        "ttft_s": 0.05005639999581035,
+        "decode_s": 2.210161099996185,
+        "wall_s": 2.260350099997595
+      }
+    },
+    {
+      "id": "HumanEval/95",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 238,
+        "completion_tokens": 523,
+        "ttft_s": 0.06697499999427237,
+        "decode_s": 0.7040581000037491,
+        "wall_s": 0.7712065999949118
+      }
+    },
+    {
+      "id": "HumanEval/96",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 219,
+        "completion_tokens": 618,
+        "ttft_s": 0.061593300008098595,
+        "decode_s": 0.7785818999982439,
+        "wall_s": 0.8403415000066161
+      }
+    },
+    {
+      "id": "HumanEval/97",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 176,
+        "completion_tokens": 431,
+        "ttft_s": 0.059056099998997524,
+        "decode_s": 0.5333276000019396,
+        "wall_s": 0.5925500000012107
+      }
+    },
+    {
+      "id": "HumanEval/98",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 131,
+        "completion_tokens": 258,
+        "ttft_s": 0.0580986999993911,
+        "decode_s": 0.3237130000052275,
+        "wall_s": 0.38193109999701846
+      }
+    },
+    {
+      "id": "HumanEval/99",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 226,
+        "completion_tokens": 449,
+        "ttft_s": 0.04730130000098143,
+        "decode_s": 0.6978301999915857,
+        "wall_s": 0.7517797999898903
+      }
+    },
+    {
+      "id": "HumanEval/100",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 198,
+        "completion_tokens": 437,
+        "ttft_s": 0.06279700000595767,
+        "decode_s": 0.5834407999936957,
+        "wall_s": 0.6463989000039874
+      }
+    },
+    {
+      "id": "HumanEval/101",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 177,
+        "completion_tokens": 211,
+        "ttft_s": 0.0443368999985978,
+        "decode_s": 0.2718880999891553,
+        "wall_s": 0.31637359999876935
+      }
+    },
+    {
+      "id": "HumanEval/102",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 157,
+        "completion_tokens": 388,
+        "ttft_s": 0.046304400006192736,
+        "decode_s": 0.6105062999995425,
+        "wall_s": 0.6569489000103204
+      }
+    },
+    {
+      "id": "HumanEval/103",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 212,
+        "completion_tokens": 573,
+        "ttft_s": 0.06139489999623038,
+        "decode_s": 0.8013058000069577,
+        "wall_s": 0.8629172000073595
+      }
+    },
+    {
+      "id": "HumanEval/104",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 178,
+        "completion_tokens": 446,
+        "ttft_s": 0.058443300004000776,
+        "decode_s": 0.6475964999990538,
+        "wall_s": 0.7127732000080869
+      }
+    },
+    {
+      "id": "HumanEval/105",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 348,
+        "completion_tokens": 588,
+        "ttft_s": 0.050367000003461726,
+        "decode_s": 0.7322260999935679,
+        "wall_s": 0.7827598000003491
+      }
+    },
+    {
+      "id": "HumanEval/106",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 188,
+        "completion_tokens": 418,
+        "ttft_s": 0.04971020000812132,
+        "decode_s": 0.4957521999895107,
+        "wall_s": 0.5456314000039129
+      }
+    },
+    {
+      "id": "HumanEval/107",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 282,
+        "completion_tokens": 551,
+        "ttft_s": 0.06366390000039246,
+        "decode_s": 0.6234758999926271,
+        "wall_s": 0.6872894999978598
+      }
+    },
+    {
+      "id": "HumanEval/108",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 188,
+        "completion_tokens": 494,
+        "ttft_s": 0.06551370001398027,
+        "decode_s": 0.6684518999973079,
+        "wall_s": 0.7340889000042807
+      }
+    },
+    {
+      "id": "HumanEval/109",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 363,
+        "completion_tokens": 777,
+        "ttft_s": 0.06647099999827333,
+        "decode_s": 1.1488941999996314,
+        "wall_s": 1.2221254000032786
+      }
+    },
+    {
+      "id": "HumanEval/110",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 262,
+        "completion_tokens": 501,
+        "ttft_s": 0.06915229999867734,
+        "decode_s": 0.6052169999893522,
+        "wall_s": 0.6744877000019187
+      }
+    },
+    {
+      "id": "HumanEval/111",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 215,
+        "completion_tokens": 299,
+        "ttft_s": 0.05083949999243487,
+        "decode_s": 0.34242050000466406,
+        "wall_s": 0.39341749998857267
+      }
+    },
+    {
+      "id": "HumanEval/112",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 224,
+        "completion_tokens": 225,
+        "ttft_s": 0.060140299989143386,
+        "decode_s": 0.266437300000689,
+        "wall_s": 0.326725399994757
+      }
+    },
+    {
+      "id": "HumanEval/113",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 245,
+        "completion_tokens": 617,
+        "ttft_s": 0.0629151000030106,
+        "decode_s": 0.9254546999873128,
+        "wall_s": 0.9951736999937566
+      }
+    },
+    {
+      "id": "HumanEval/114",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 146,
+        "completion_tokens": 389,
+        "ttft_s": 0.0593075999931898,
+        "decode_s": 0.5538442999968538,
+        "wall_s": 0.6132701999886194
+      }
+    },
+    {
+      "id": "HumanEval/115",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 394,
+        "completion_tokens": 497,
+        "ttft_s": 0.053234699997119606,
+        "decode_s": 0.6054563999932725,
+        "wall_s": 0.6588453999866033
+      }
+    },
+    {
+      "id": "HumanEval/116",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 233,
+        "completion_tokens": 2475,
+        "ttft_s": 0.06674180000845809,
+        "decode_s": 4.366146599990316,
+        "wall_s": 4.4330967999994755
+      }
+    },
+    {
+      "id": "HumanEval/117",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 246,
+        "completion_tokens": 437,
+        "ttft_s": 0.06082029998651706,
+        "decode_s": 0.6597601000103168,
+        "wall_s": 0.7207312999962596
+      }
+    },
+    {
+      "id": "HumanEval/118",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 212,
+        "completion_tokens": 1440,
+        "ttft_s": 0.06136100000003353,
+        "decode_s": 2.3558649999904446,
+        "wall_s": 2.426133299988578
+      }
+    },
+    {
+      "id": "HumanEval/119",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 232,
+        "completion_tokens": 469,
+        "ttft_s": 0.047308900000643916,
+        "decode_s": 0.5734468000009656,
+        "wall_s": 0.6274635000008857
+      }
+    },
+    {
+      "id": "HumanEval/120",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 291,
+        "completion_tokens": 400,
+        "ttft_s": 0.06545479998749215,
+        "decode_s": 0.43103450001217425,
+        "wall_s": 0.49667649999901187
+      }
+    },
+    {
+      "id": "HumanEval/121",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 160,
+        "completion_tokens": 252,
+        "ttft_s": 0.04815979998966213,
+        "decode_s": 0.3009069000108866,
+        "wall_s": 0.34926719999930356
+      }
+    },
+    {
+      "id": "HumanEval/122",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 198,
+        "completion_tokens": 1045,
+        "ttft_s": 0.061318199994275346,
+        "decode_s": 2.0333335000032093,
+        "wall_s": 2.0948267999920063
+      }
+    },
+    {
+      "id": "HumanEval/123",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 295,
+        "completion_tokens": 385,
+        "ttft_s": 0.05080209999869112,
+        "decode_s": 0.43046239999239333,
+        "wall_s": 0.4814229999901727
+      }
+    },
+    {
+      "id": "HumanEval/124",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 350,
+        "completion_tokens": 950,
+        "ttft_s": 0.0554816999938339,
+        "decode_s": 1.3046100000065053,
+        "wall_s": 1.360286900002393
+      }
+    },
+    {
+      "id": "HumanEval/125",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 200,
+        "completion_tokens": 528,
+        "ttft_s": 0.051231699995696545,
+        "decode_s": 0.722905400005402,
+        "wall_s": 0.7742509999952745
+      }
+    },
+    {
+      "id": "HumanEval/126",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 307,
+        "completion_tokens": 464,
+        "ttft_s": 0.0649007000029087,
+        "decode_s": 0.5587022999970941,
+        "wall_s": 0.6237478999973973
+      }
+    },
+    {
+      "id": "HumanEval/127",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 324,
+        "completion_tokens": 564,
+        "ttft_s": 0.0695865000016056,
+        "decode_s": 0.6419663999986369,
+        "wall_s": 0.7116728999972111
+      }
+    },
+    {
+      "id": "HumanEval/128",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 182,
+        "completion_tokens": 462,
+        "ttft_s": 0.050748299996485,
+        "decode_s": 0.6409048000059556,
+        "wall_s": 0.6983682999998564
+      }
+    },
+    {
+      "id": "HumanEval/129",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 466,
+        "completion_tokens": 1787,
+        "ttft_s": 0.0549994000029983,
+        "decode_s": 2.9019848000025377,
+        "wall_s": 2.957128800000646
+      }
+    },
+    {
+      "id": "HumanEval/130",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 300,
+        "completion_tokens": 1012,
+        "ttft_s": 0.07073510000191163,
+        "decode_s": 1.2801613000046927,
+        "wall_s": 1.3510277000023052
+      }
+    },
+    {
+      "id": "HumanEval/131",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 133,
+        "completion_tokens": 453,
+        "ttft_s": 0.06315459999314044,
+        "decode_s": 0.6562742000096478,
+        "wall_s": 0.7195726999925682
+      }
+    },
+    {
+      "id": "HumanEval/132",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 192,
+        "completion_tokens": 4791,
+        "ttft_s": 0.05917960000806488,
+        "decode_s": 10.78222549999191,
+        "wall_s": 10.841535400002613
+      }
+    },
+    {
+      "id": "HumanEval/133",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 221,
+        "completion_tokens": 472,
+        "ttft_s": 0.06092709999938961,
+        "decode_s": 0.5166311000066344,
+        "wall_s": 0.5777364999958081
+      }
+    },
+    {
+      "id": "HumanEval/134",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 197,
+        "completion_tokens": 1222,
+        "ttft_s": 0.060717500004102476,
+        "decode_s": 2.2620756999967853,
+        "wall_s": 2.3229274000041187
+      }
+    },
+    {
+      "id": "HumanEval/135",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 161,
+        "completion_tokens": 414,
+        "ttft_s": 0.05765770000289194,
+        "decode_s": 0.5235754000023007,
+        "wall_s": 0.5813865000091027
+      }
+    },
+    {
+      "id": "HumanEval/136",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 201,
+        "completion_tokens": 443,
+        "ttft_s": 0.06034299999009818,
+        "decode_s": 0.5295079000061378,
+        "wall_s": 0.5899878999916837
+      }
+    },
+    {
+      "id": "HumanEval/137",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 203,
+        "completion_tokens": 438,
+        "ttft_s": 0.060227299996768124,
+        "decode_s": 0.5820623000035994,
+        "wall_s": 0.6424182999908226
+      }
+    },
+    {
+      "id": "HumanEval/138",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 133,
+        "completion_tokens": 374,
+        "ttft_s": 0.05842359999951441,
+        "decode_s": 0.47748349999892525,
+        "wall_s": 0.5360508000012487
+      }
+    },
+    {
+      "id": "HumanEval/139",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 158,
+        "completion_tokens": 399,
+        "ttft_s": 0.05963489999703597,
+        "decode_s": 0.527346300004865,
+        "wall_s": 0.58712199999718
+      }
+    },
+    {
+      "id": "HumanEval/140",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 167,
+        "completion_tokens": 1156,
+        "ttft_s": 0.044062799992389046,
+        "decode_s": 1.8357088000047952,
+        "wall_s": 1.888664099999005
+      }
+    },
+    {
+      "id": "HumanEval/141",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 278,
+        "completion_tokens": 634,
+        "ttft_s": 0.06385050000972115,
+        "decode_s": 0.9236639000009745,
+        "wall_s": 0.9876682000030996
+      }
+    },
+    {
+      "id": "HumanEval/142",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 229,
+        "completion_tokens": 473,
+        "ttft_s": 0.06577279999328312,
+        "decode_s": 0.5703237999987323,
+        "wall_s": 0.63627259999339
+      }
+    },
+    {
+      "id": "HumanEval/143",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 218,
+        "completion_tokens": 383,
+        "ttft_s": 0.06013070000335574,
+        "decode_s": 0.44640650000656024,
+        "wall_s": 0.506712400005199
+      }
+    },
+    {
+      "id": "HumanEval/144",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 216,
+        "completion_tokens": 483,
+        "ttft_s": 0.06267360001220368,
+        "decode_s": 0.6322298999875784,
+        "wall_s": 0.695055100004538
+      }
+    },
+    {
+      "id": "HumanEval/145",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 184,
+        "completion_tokens": 4562,
+        "ttft_s": 0.0596957000088878,
+        "decode_s": 9.33237299999746,
+        "wall_s": 9.39939520000189
+      }
+    },
+    {
+      "id": "HumanEval/146",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 187,
+        "completion_tokens": 625,
+        "ttft_s": 0.06043370001134463,
+        "decode_s": 0.9002771999948891,
+        "wall_s": 0.968690499998047
+      }
+    },
+    {
+      "id": "HumanEval/147",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 231,
+        "completion_tokens": 1795,
+        "ttft_s": 0.04749770001217257,
+        "decode_s": 2.7339280000014696,
+        "wall_s": 2.7883911000099033
+      }
+    },
+    {
+      "id": "HumanEval/148",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 272,
+        "completion_tokens": 503,
+        "ttft_s": 0.0486073999927612,
+        "decode_s": 0.6022706000076141,
+        "wall_s": 0.6510309000004781
+      }
+    },
+    {
+      "id": "HumanEval/149",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 255,
+        "completion_tokens": 439,
+        "ttft_s": 0.0673263000062434,
+        "decode_s": 0.5809970999980578,
+        "wall_s": 0.6485419000091497
+      }
+    },
+    {
+      "id": "HumanEval/150",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 148,
+        "completion_tokens": 244,
+        "ttft_s": 0.05763870000373572,
+        "decode_s": 0.2724770000058925,
+        "wall_s": 0.33028720000584144
+      }
+    },
+    {
+      "id": "HumanEval/151",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 198,
+        "completion_tokens": 521,
+        "ttft_s": 0.05979040000238456,
+        "decode_s": 0.7033116999955382,
+        "wall_s": 0.7632441000023391
+      }
+    },
+    {
+      "id": "HumanEval/152",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 293,
+        "completion_tokens": 261,
+        "ttft_s": 0.06568390000029467,
+        "decode_s": 0.25381219999690074,
+        "wall_s": 0.31960639999306295
+      }
+    },
+    {
+      "id": "HumanEval/153",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 339,
+        "completion_tokens": 908,
+        "ttft_s": 0.07113989999925252,
+        "decode_s": 1.3294773999950849,
+        "wall_s": 1.4007368000020506
+      }
+    },
+    {
+      "id": "HumanEval/154",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 185,
+        "completion_tokens": 495,
+        "ttft_s": 0.0488063999946462,
+        "decode_s": 0.7365862000006018,
+        "wall_s": 0.7855724999972153
+      }
+    },
+    {
+      "id": "HumanEval/155",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 128,
+        "completion_tokens": 223,
+        "ttft_s": 0.05433300000731833,
+        "decode_s": 0.31010459999379236,
+        "wall_s": 0.3645874000067124
+      }
+    },
+    {
+      "id": "HumanEval/156",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 171,
+        "completion_tokens": 704,
+        "ttft_s": 0.059769200001028366,
+        "decode_s": 0.9042797000001883,
+        "wall_s": 0.9641826000006404
+      }
+    },
+    {
+      "id": "HumanEval/157",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 169,
+        "completion_tokens": 543,
+        "ttft_s": 0.05870100000174716,
+        "decode_s": 0.8361068000085652,
+        "wall_s": 0.8949617000034777
+      }
+    },
+    {
+      "id": "HumanEval/158",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 179,
+        "completion_tokens": 426,
+        "ttft_s": 0.05852180000510998,
+        "decode_s": 0.6213052999955835,
+        "wall_s": 0.6799750999925891
+      }
+    },
+    {
+      "id": "HumanEval/159",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 362,
+        "completion_tokens": 671,
+        "ttft_s": 0.052332599996589124,
+        "decode_s": 0.7752812999970047,
+        "wall_s": 0.827763799999957
+      }
+    },
+    {
+      "id": "HumanEval/160",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": false,
+      "humaneval_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 273,
+        "completion_tokens": 1033,
+        "ttft_s": 0.054364399999030866,
+        "decode_s": 1.5704051999928197,
+        "wall_s": 1.6249510999914492
+      }
+    },
+    {
+      "id": "HumanEval/161",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 173,
+        "completion_tokens": 207,
+        "ttft_s": 0.06422050000401214,
+        "decode_s": 0.2700139999942621,
+        "wall_s": 0.3409416000067722
+      }
+    },
+    {
+      "id": "HumanEval/162",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 146,
+        "completion_tokens": 219,
+        "ttft_s": 0.058627000005799346,
+        "decode_s": 0.2905917000025511,
+        "wall_s": 0.34936770000786055
+      }
+    },
+    {
+      "id": "HumanEval/163",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "humaneval_pass": true,
+      "humaneval_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 168,
+        "completion_tokens": 692,
+        "ttft_s": 0.060584500010008924,
+        "decode_s": 1.2049204999930225,
+        "wall_s": 1.2656342999980552
+      }
+    }
+  ]
+}

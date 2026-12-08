@@ -1,0 +1,6873 @@
+{
+  "benchmark": "MBPP base tests and MBPP+ on the 378 EvalPlus tasks",
+  "generation": {
+    "date_utc": "2026-12-08",
+    "profile": "lysios-131072-fp8-r13",
+    "gpu": "RTX 4090",
+    "platform": "native Windows",
+    "concurrency": 1,
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "seed": 17,
+    "max_completion_tokens": 16384,
+    "reasoning_mode": "deployed default",
+    "benchmark_prompt_sha256": "df4027f16d39c498251e391f12e8027536ca273c7d389b68ffffce432fae5b03",
+    "request_runner_sha256": "382ae3f1c4392bf08a9d5058baf57872a843dacc44770b5f5086c7a16b8b4594"
+  },
+  "official_scoring": {
+    "dataset": "MbppPlus-v0.2.0",
+    "dataset_sha256": "b54e762755248ca411b523c917fa9f93c07b5ff2966bf60b3917b853926a3dad",
+    "evalplus": "0.3.1",
+    "mbpp_pass_at_1": 0.9417989417989417,
+    "mbpp_passed": 356,
+    "mbpp_plus_pass_at_1": 0.7486772486772487,
+    "mbpp_plus_passed": 283,
+    "n": 378,
+    "python": "3.12.3",
+    "samples_sha256": "bc8b27b6b6636f66a6700f7bafba2f4f2357dc03b24d6a1a9cbee0f5005c4020",
+    "sandbox": {
+      "gid": 65534,
+      "gpu_devices": false,
+      "network_interfaces": [
+        "lo"
+      ],
+      "uid": 65534
+    },
+    "sanitized_samples_sha256": "45eccc5e94cdc0c90768d75375bbd18a1edde34800f07a61e77db75932bb7e8e"
+  },
+  "timing_summary": {
+    "expected_cases": 378,
+    "recorded_cases": 378,
+    "missing_cases": 0,
+    "completed_requests": 378,
+    "transport_failure_count": 0,
+    "finish_counts": {
+      "stop": 378
+    },
+    "requests_retried": 0,
+    "steady_timing_requests": 378,
+    "prompt_tokens": 43420,
+    "completion_tokens_including_reasoning": 279594,
+    "post_first_timed_tokens": 279216,
+    "decode_s": 483.30545870005153,
+    "pooled_steady_decode_tok_s": 577.7215940225635,
+    "mean_per_request_decode_tok_s": 649.0481962140757,
+    "mean_per_request_end_to_end_tok_s": 597.225703678134,
+    "end_to_end_timing_requests": 378,
+    "per_request_decode_tok_s_median": 645.4494977143606,
+    "per_request_decode_tok_s_p10": 549.4683731262247,
+    "per_request_decode_tok_s_p90": 753.6148971196701,
+    "ttft_s_median": 0.053928600005747285,
+    "ttft_s_p90": 0.05811265999800526,
+    "request_wall_s_sum": 503.2242617998854,
+    "request_wall_s_median": 0.7665016499959165,
+    "request_wall_s_p90": 1.9547009699948832
+  },
+  "cases": [
+    {
+      "id": "Mbpp/2",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 118,
+        "completion_tokens": 767,
+        "ttft_s": 0.24920029999339022,
+        "decode_s": 1.2795578999939607,
+        "wall_s": 1.5289048999984516
+      }
+    },
+    {
+      "id": "Mbpp/3",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 87,
+        "completion_tokens": 391,
+        "ttft_s": 0.038720999989891425,
+        "decode_s": 0.5776473000005353,
+        "wall_s": 0.6165332999953534
+      }
+    },
+    {
+      "id": "Mbpp/4",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 144,
+        "completion_tokens": 662,
+        "ttft_s": 0.05721980000089388,
+        "decode_s": 1.0169839000009233,
+        "wall_s": 1.0743463999970118
+      }
+    },
+    {
+      "id": "Mbpp/6",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 101,
+        "completion_tokens": 591,
+        "ttft_s": 0.040215899993199855,
+        "decode_s": 0.9472001000103774,
+        "wall_s": 0.9875562999950489
+      }
+    },
+    {
+      "id": "Mbpp/7",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 112,
+        "completion_tokens": 378,
+        "ttft_s": 0.03963110000768211,
+        "decode_s": 0.5459563999902457,
+        "wall_s": 0.5856972000037786
+      }
+    },
+    {
+      "id": "Mbpp/8",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 152,
+        "completion_tokens": 167,
+        "ttft_s": 0.05950319999828935,
+        "decode_s": 0.2290458000061335,
+        "wall_s": 0.28866330000164453
+      }
+    },
+    {
+      "id": "Mbpp/9",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 743,
+        "ttft_s": 0.038894199999049306,
+        "decode_s": 1.2323220999969635,
+        "wall_s": 1.271414899994852
+      }
+    },
+    {
+      "id": "Mbpp/11",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 400,
+        "ttft_s": 0.0532212999969488,
+        "decode_s": 0.5775584999937564,
+        "wall_s": 0.6309418000018923
+      }
+    },
+    {
+      "id": "Mbpp/12",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 144,
+        "completion_tokens": 353,
+        "ttft_s": 0.055075500000384636,
+        "decode_s": 0.488746800008812,
+        "wall_s": 0.5439964999968652
+      }
+    },
+    {
+      "id": "Mbpp/14",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 582,
+        "ttft_s": 0.05426840001018718,
+        "decode_s": 1.0120124999957625,
+        "wall_s": 1.073041600000579
+      }
+    },
+    {
+      "id": "Mbpp/16",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 105,
+        "completion_tokens": 751,
+        "ttft_s": 0.05294480000156909,
+        "decode_s": 1.4628677000000607,
+        "wall_s": 1.5160082000074908
+      }
+    },
+    {
+      "id": "Mbpp/17",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 186,
+        "ttft_s": 0.052915699998266064,
+        "decode_s": 0.218794300002628,
+        "wall_s": 0.2718743000004906
+      }
+    },
+    {
+      "id": "Mbpp/18",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 296,
+        "ttft_s": 0.0544101999985287,
+        "decode_s": 0.5177798000077019,
+        "wall_s": 0.5723336000082782
+      }
+    },
+    {
+      "id": "Mbpp/19",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 356,
+        "ttft_s": 0.05657479999354109,
+        "decode_s": 0.5491016000014497,
+        "wall_s": 0.6058298999996623
+      }
+    },
+    {
+      "id": "Mbpp/20",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 1083,
+        "ttft_s": 0.05239820000133477,
+        "decode_s": 1.7636516000056872,
+        "wall_s": 1.8161963000020478
+      }
+    },
+    {
+      "id": "Mbpp/56",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 932,
+        "ttft_s": 0.05332279999856837,
+        "decode_s": 1.5583641999983229,
+        "wall_s": 1.6118319999950472
+      }
+    },
+    {
+      "id": "Mbpp/57",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 326,
+        "ttft_s": 0.054632700004731305,
+        "decode_s": 0.5300726999994367,
+        "wall_s": 0.5848823999986053
+      }
+    },
+    {
+      "id": "Mbpp/58",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 304,
+        "ttft_s": 0.05197430000407621,
+        "decode_s": 0.46021839999593794,
+        "wall_s": 0.5123641000100179
+      }
+    },
+    {
+      "id": "Mbpp/59",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 89,
+        "completion_tokens": 432,
+        "ttft_s": 0.039080899994587526,
+        "decode_s": 0.6708249999937834,
+        "wall_s": 0.7100508999865269
+      }
+    },
+    {
+      "id": "Mbpp/61",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 889,
+        "ttft_s": 0.05416069999046158,
+        "decode_s": 1.481535900005838,
+        "wall_s": 1.5358580000029178
+      }
+    },
+    {
+      "id": "Mbpp/62",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 149,
+        "ttft_s": 0.039496700002928264,
+        "decode_s": 0.18398739999975078,
+        "wall_s": 0.22367330000270158
+      }
+    },
+    {
+      "id": "Mbpp/63",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 115,
+        "completion_tokens": 352,
+        "ttft_s": 0.05800669999734964,
+        "decode_s": 0.5924158999987412,
+        "wall_s": 0.6505546999978833
+      }
+    },
+    {
+      "id": "Mbpp/64",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 149,
+        "completion_tokens": 376,
+        "ttft_s": 0.05878979999397416,
+        "decode_s": 0.596157799998764,
+        "wall_s": 0.6550956999999471
+      }
+    },
+    {
+      "id": "Mbpp/65",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 696,
+        "ttft_s": 0.04021999999531545,
+        "decode_s": 1.1047783000103664,
+        "wall_s": 1.1451375000033295
+      }
+    },
+    {
+      "id": "Mbpp/66",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 181,
+        "ttft_s": 0.05447540000022855,
+        "decode_s": 0.2590273999958299,
+        "wall_s": 0.31364350000512786
+      }
+    },
+    {
+      "id": "Mbpp/67",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 960,
+        "ttft_s": 0.05298539999057539,
+        "decode_s": 1.5807742000033613,
+        "wall_s": 1.6338822999969125
+      }
+    },
+    {
+      "id": "Mbpp/68",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 403,
+        "ttft_s": 0.04134599999815691,
+        "decode_s": 0.6180935000011232,
+        "wall_s": 0.6595844999974361
+      }
+    },
+    {
+      "id": "Mbpp/69",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 787,
+        "ttft_s": 0.03919389999646228,
+        "decode_s": 1.236142399997334,
+        "wall_s": 1.2821797999931732
+      }
+    },
+    {
+      "id": "Mbpp/70",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 112,
+        "completion_tokens": 267,
+        "ttft_s": 0.052124499998171814,
+        "decode_s": 0.3924559000006411,
+        "wall_s": 0.4447259999869857
+      }
+    },
+    {
+      "id": "Mbpp/71",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 119,
+        "completion_tokens": 892,
+        "ttft_s": 0.042214499990222976,
+        "decode_s": 1.4338886000041384,
+        "wall_s": 1.4762507999985246
+      }
+    },
+    {
+      "id": "Mbpp/72",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 98,
+        "completion_tokens": 848,
+        "ttft_s": 0.03951230000529904,
+        "decode_s": 1.4136571999988519,
+        "wall_s": 1.4533450000017183
+      }
+    },
+    {
+      "id": "Mbpp/74",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 105,
+        "completion_tokens": 523,
+        "ttft_s": 0.054535800009034574,
+        "decode_s": 0.812110799990478,
+        "wall_s": 0.8667949000082444
+      }
+    },
+    {
+      "id": "Mbpp/75",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 137,
+        "completion_tokens": 369,
+        "ttft_s": 0.05801989999599755,
+        "decode_s": 0.5620355999999447,
+        "wall_s": 0.6202055999892764
+      }
+    },
+    {
+      "id": "Mbpp/77",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 286,
+        "ttft_s": 0.05107570000109263,
+        "decode_s": 0.448644999996759,
+        "wall_s": 0.4998825999937253
+      }
+    },
+    {
+      "id": "Mbpp/79",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 154,
+        "ttft_s": 0.03867690000333823,
+        "decode_s": 0.2381189000006998,
+        "wall_s": 0.27692270000989083
+      }
+    },
+    {
+      "id": "Mbpp/80",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 661,
+        "ttft_s": 0.05320620001293719,
+        "decode_s": 0.9825157999875955,
+        "wall_s": 1.0358652000140864
+      }
+    },
+    {
+      "id": "Mbpp/82",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 116,
+        "completion_tokens": 302,
+        "ttft_s": 0.056086700002197176,
+        "decode_s": 0.41810320000513457,
+        "wall_s": 0.47434260000591166
+      }
+    },
+    {
+      "id": "Mbpp/84",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 1280,
+        "ttft_s": 0.05302179999125656,
+        "decode_s": 1.952648999998928,
+        "wall_s": 2.0058393999934196
+      }
+    },
+    {
+      "id": "Mbpp/85",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 119,
+        "completion_tokens": 278,
+        "ttft_s": 0.05592720001004636,
+        "decode_s": 0.3520599999901606,
+        "wall_s": 0.40814520001003984
+      }
+    },
+    {
+      "id": "Mbpp/86",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 362,
+        "ttft_s": 0.0528521000087494,
+        "decode_s": 0.5177706999966176,
+        "wall_s": 0.570762300005299
+      }
+    },
+    {
+      "id": "Mbpp/87",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 174,
+        "completion_tokens": 624,
+        "ttft_s": 0.044709099995088764,
+        "decode_s": 1.0175961000059033,
+        "wall_s": 1.0690542999946047
+      }
+    },
+    {
+      "id": "Mbpp/88",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 165,
+        "completion_tokens": 639,
+        "ttft_s": 0.0589303999877302,
+        "decode_s": 0.8414935000037076,
+        "wall_s": 0.9005662999988999
+      }
+    },
+    {
+      "id": "Mbpp/89",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 90,
+        "completion_tokens": 445,
+        "ttft_s": 0.05316270000184886,
+        "decode_s": 0.7817711000097916,
+        "wall_s": 0.8350665000034496
+      }
+    },
+    {
+      "id": "Mbpp/90",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 211,
+        "ttft_s": 0.0532894999923883,
+        "decode_s": 0.3249750000104541,
+        "wall_s": 0.3784084999933839
+      }
+    },
+    {
+      "id": "Mbpp/91",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 110,
+        "completion_tokens": 374,
+        "ttft_s": 0.05489529999613296,
+        "decode_s": 0.5911708000057843,
+        "wall_s": 0.6461906999902567
+      }
+    },
+    {
+      "id": "Mbpp/92",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 98,
+        "completion_tokens": 3452,
+        "ttft_s": 0.05418859999917913,
+        "decode_s": 7.890528299991274,
+        "wall_s": 7.944879599992419
+      }
+    },
+    {
+      "id": "Mbpp/93",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 95,
+        "completion_tokens": 983,
+        "ttft_s": 0.054042300005676225,
+        "decode_s": 1.7280637999938335,
+        "wall_s": 1.782248300005449
+      }
+    },
+    {
+      "id": "Mbpp/94",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 126,
+        "completion_tokens": 350,
+        "ttft_s": 0.04059129999950528,
+        "decode_s": 0.5204020000091987,
+        "wall_s": 0.5612177000002703
+      }
+    },
+    {
+      "id": "Mbpp/95",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 192,
+        "ttft_s": 0.054294300003675744,
+        "decode_s": 0.2824914000084391,
+        "wall_s": 0.3369395000045188
+      }
+    },
+    {
+      "id": "Mbpp/96",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 396,
+        "ttft_s": 0.0530257999926107,
+        "decode_s": 0.5136961000098381,
+        "wall_s": 0.5668678999936674
+      }
+    },
+    {
+      "id": "Mbpp/97",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 182,
+        "completion_tokens": 698,
+        "ttft_s": 0.05825439999171067,
+        "decode_s": 0.9067850999999791,
+        "wall_s": 0.9651864000043133
+      }
+    },
+    {
+      "id": "Mbpp/98",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 124,
+        "completion_tokens": 324,
+        "ttft_s": 0.04197130000102334,
+        "decode_s": 0.46501239998906385,
+        "wall_s": 0.5071360000001732
+      }
+    },
+    {
+      "id": "Mbpp/99",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 488,
+        "ttft_s": 0.05588069999066647,
+        "decode_s": 0.70707720000064,
+        "wall_s": 0.7630640999996103
+      }
+    },
+    {
+      "id": "Mbpp/100",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 5437,
+        "ttft_s": 0.05524790000345092,
+        "decode_s": 10.402939599996898,
+        "wall_s": 10.466780600007041
+      }
+    },
+    {
+      "id": "Mbpp/101",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 746,
+        "ttft_s": 0.054642100003547966,
+        "decode_s": 1.1168169000011403,
+        "wall_s": 1.1716453999979421
+      }
+    },
+    {
+      "id": "Mbpp/102",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 578,
+        "ttft_s": 0.05442879999463912,
+        "decode_s": 1.0762427000008756,
+        "wall_s": 1.1308675999898696
+      }
+    },
+    {
+      "id": "Mbpp/103",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 1623,
+        "ttft_s": 0.053290899988496676,
+        "decode_s": 2.594817700010026,
+        "wall_s": 2.648287399992114
+      }
+    },
+    {
+      "id": "Mbpp/104",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 131,
+        "completion_tokens": 306,
+        "ttft_s": 0.056774500000756234,
+        "decode_s": 0.462272100005066,
+        "wall_s": 0.5257780000101775
+      }
+    },
+    {
+      "id": "Mbpp/105",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 270,
+        "ttft_s": 0.052145200010272674,
+        "decode_s": 0.48369159999128897,
+        "wall_s": 0.535978800005978
+      }
+    },
+    {
+      "id": "Mbpp/106",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 116,
+        "completion_tokens": 286,
+        "ttft_s": 0.05444369999167975,
+        "decode_s": 0.4596437000000151,
+        "wall_s": 0.5142486999975517
+      }
+    },
+    {
+      "id": "Mbpp/108",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 228,
+        "completion_tokens": 757,
+        "ttft_s": 0.04531430000497494,
+        "decode_s": 1.0250735000008717,
+        "wall_s": 1.0793154000130016
+      }
+    },
+    {
+      "id": "Mbpp/109",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 110,
+        "completion_tokens": 3495,
+        "ttft_s": 0.054504300002008677,
+        "decode_s": 7.065568799996981,
+        "wall_s": 7.120213699992746
+      }
+    },
+    {
+      "id": "Mbpp/111",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 160,
+        "completion_tokens": 574,
+        "ttft_s": 0.057819800000288524,
+        "decode_s": 0.8853969000047073,
+        "wall_s": 0.9433629999984987
+      }
+    },
+    {
+      "id": "Mbpp/113",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 88,
+        "completion_tokens": 625,
+        "ttft_s": 0.03597230000013951,
+        "decode_s": 1.2118789999949513,
+        "wall_s": 1.24799570000323
+      }
+    },
+    {
+      "id": "Mbpp/116",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 302,
+        "ttft_s": 0.05310979999194387,
+        "decode_s": 0.5454644999990705,
+        "wall_s": 0.5987147999985609
+      }
+    },
+    {
+      "id": "Mbpp/118",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 98,
+        "completion_tokens": 133,
+        "ttft_s": 0.05561379999562632,
+        "decode_s": 0.21952260000398383,
+        "wall_s": 0.2817829999985406
+      }
+    },
+    {
+      "id": "Mbpp/119",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 1131,
+        "ttft_s": 0.053642900005797856,
+        "decode_s": 1.914229999994859,
+        "wall_s": 1.9680261000030441
+      }
+    },
+    {
+      "id": "Mbpp/120",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 119,
+        "completion_tokens": 430,
+        "ttft_s": 0.057601900000008754,
+        "decode_s": 0.6835436999972444,
+        "wall_s": 0.7412531000009039
+      }
+    },
+    {
+      "id": "Mbpp/123",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 1522,
+        "ttft_s": 0.05446739999752026,
+        "decode_s": 2.834546300000511,
+        "wall_s": 2.896016899991082
+      }
+    },
+    {
+      "id": "Mbpp/124",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 120,
+        "completion_tokens": 546,
+        "ttft_s": 0.04317659999651369,
+        "decode_s": 0.8605902999988757,
+        "wall_s": 0.9039398999884725
+      }
+    },
+    {
+      "id": "Mbpp/125",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 117,
+        "completion_tokens": 1648,
+        "ttft_s": 0.055429200001526624,
+        "decode_s": 2.5431412999896565,
+        "wall_s": 2.598691499995766
+      }
+    },
+    {
+      "id": "Mbpp/126",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 653,
+        "ttft_s": 0.03693149999890011,
+        "decode_s": 0.9843319999927189,
+        "wall_s": 1.0214069999929052
+      }
+    },
+    {
+      "id": "Mbpp/127",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 88,
+        "completion_tokens": 430,
+        "ttft_s": 0.037148900009924546,
+        "decode_s": 0.6906458999874303,
+        "wall_s": 0.7279417000099784
+      }
+    },
+    {
+      "id": "Mbpp/128",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 105,
+        "completion_tokens": 348,
+        "ttft_s": 0.05624729998817202,
+        "decode_s": 0.5511960000003455,
+        "wall_s": 0.6075625999947079
+      }
+    },
+    {
+      "id": "Mbpp/129",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 141,
+        "completion_tokens": 987,
+        "ttft_s": 0.0427211000060197,
+        "decode_s": 1.369400700001279,
+        "wall_s": 1.412258100011968
+      }
+    },
+    {
+      "id": "Mbpp/130",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 130,
+        "completion_tokens": 873,
+        "ttft_s": 0.05761340000026394,
+        "decode_s": 1.3254360999999335,
+        "wall_s": 1.3831923000107054
+      }
+    },
+    {
+      "id": "Mbpp/131",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 511,
+        "ttft_s": 0.05554270000720862,
+        "decode_s": 0.778452800004743,
+        "wall_s": 0.834139900005539
+      }
+    },
+    {
+      "id": "Mbpp/132",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 113,
+        "completion_tokens": 240,
+        "ttft_s": 0.05634470000222791,
+        "decode_s": 0.3470153999951435,
+        "wall_s": 0.41009479999775067
+      }
+    },
+    {
+      "id": "Mbpp/133",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 124,
+        "completion_tokens": 201,
+        "ttft_s": 0.054376400003093295,
+        "decode_s": 0.28075569999055006,
+        "wall_s": 0.33528889999433886
+      }
+    },
+    {
+      "id": "Mbpp/135",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 325,
+        "ttft_s": 0.04216979999910109,
+        "decode_s": 0.4384435999963898,
+        "wall_s": 0.4807631999865407
+      }
+    },
+    {
+      "id": "Mbpp/137",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 151,
+        "completion_tokens": 641,
+        "ttft_s": 0.058015200003865175,
+        "decode_s": 0.8697217000008095,
+        "wall_s": 0.9279030000034254
+      }
+    },
+    {
+      "id": "Mbpp/138",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 107,
+        "completion_tokens": 5304,
+        "ttft_s": 0.055846700008260086,
+        "decode_s": 11.65311610000208,
+        "wall_s": 11.709106300011626
+      }
+    },
+    {
+      "id": "Mbpp/139",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 120,
+        "completion_tokens": 997,
+        "ttft_s": 0.04081910000240896,
+        "decode_s": 1.7094052000029478,
+        "wall_s": 1.750374399998691
+      }
+    },
+    {
+      "id": "Mbpp/140",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 131,
+        "completion_tokens": 544,
+        "ttft_s": 0.05793009999615606,
+        "decode_s": 0.9275463000085438,
+        "wall_s": 0.9856208999990486
+      }
+    },
+    {
+      "id": "Mbpp/141",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 122,
+        "completion_tokens": 1086,
+        "ttft_s": 0.05669990000023972,
+        "decode_s": 1.6555337000027066,
+        "wall_s": 1.712387799998396
+      }
+    },
+    {
+      "id": "Mbpp/142",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 140,
+        "completion_tokens": 461,
+        "ttft_s": 0.04253120000066701,
+        "decode_s": 0.5911196000088239,
+        "wall_s": 0.6338124000030803
+      }
+    },
+    {
+      "id": "Mbpp/145",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 301,
+        "ttft_s": 0.0529065000009723,
+        "decode_s": 0.4948480000020936,
+        "wall_s": 0.5479027999972459
+      }
+    },
+    {
+      "id": "Mbpp/160",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 114,
+        "completion_tokens": 7618,
+        "ttft_s": 0.055649999994784594,
+        "decode_s": 13.834961700005806,
+        "wall_s": 13.890784600007464
+      }
+    },
+    {
+      "id": "Mbpp/161",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 149,
+        "completion_tokens": 595,
+        "ttft_s": 0.041727899995748885,
+        "decode_s": 0.8306406000046991,
+        "wall_s": 0.872570799998357
+      }
+    },
+    {
+      "id": "Mbpp/162",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 125,
+        "completion_tokens": 467,
+        "ttft_s": 0.05647820000012871,
+        "decode_s": 0.7624637000117218,
+        "wall_s": 0.8190980000072159
+      }
+    },
+    {
+      "id": "Mbpp/165",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 977,
+        "ttft_s": 0.0545851000060793,
+        "decode_s": 1.6994326999993064,
+        "wall_s": 1.7541720000008354
+      }
+    },
+    {
+      "id": "Mbpp/166",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 110,
+        "completion_tokens": 742,
+        "ttft_s": 0.05729539999447297,
+        "decode_s": 1.1932836000050884,
+        "wall_s": 1.2507299999997485
+      }
+    },
+    {
+      "id": "Mbpp/167",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 98,
+        "completion_tokens": 490,
+        "ttft_s": 0.05341239999688696,
+        "decode_s": 0.6847742999962065,
+        "wall_s": 0.7383308999997098
+      }
+    },
+    {
+      "id": "Mbpp/168",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 255,
+        "ttft_s": 0.05439870001282543,
+        "decode_s": 0.3646126999956323,
+        "wall_s": 0.4191170000121929
+      }
+    },
+    {
+      "id": "Mbpp/170",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 130,
+        "completion_tokens": 765,
+        "ttft_s": 0.05972309999924619,
+        "decode_s": 1.12664180000138,
+        "wall_s": 1.1865089999919292
+      }
+    },
+    {
+      "id": "Mbpp/171",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 98,
+        "completion_tokens": 217,
+        "ttft_s": 0.05522730000666343,
+        "decode_s": 0.28996619999816176,
+        "wall_s": 0.3453451999957906
+      }
+    },
+    {
+      "id": "Mbpp/172",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 375,
+        "ttft_s": 0.05714540000190027,
+        "decode_s": 0.611419199994998,
+        "wall_s": 0.6687294000003021
+      }
+    },
+    {
+      "id": "Mbpp/222",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 360,
+        "ttft_s": 0.054999399988446385,
+        "decode_s": 0.5746760000038194,
+        "wall_s": 0.6298026000004029
+      }
+    },
+    {
+      "id": "Mbpp/223",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 150,
+        "completion_tokens": 1345,
+        "ttft_s": 0.06174930000270251,
+        "decode_s": 1.8830875999992713,
+        "wall_s": 1.9449734000081662
+      }
+    },
+    {
+      "id": "Mbpp/224",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 349,
+        "ttft_s": 0.05397699998866301,
+        "decode_s": 0.5692206000094302,
+        "wall_s": 0.6233649999921909
+      }
+    },
+    {
+      "id": "Mbpp/226",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 189,
+        "ttft_s": 0.050974600002518855,
+        "decode_s": 0.27959269999701064,
+        "wall_s": 0.33729809999931604
+      }
+    },
+    {
+      "id": "Mbpp/227",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 259,
+        "ttft_s": 0.05700980000256095,
+        "decode_s": 0.42994229999021627,
+        "wall_s": 0.4870649999938905
+      }
+    },
+    {
+      "id": "Mbpp/230",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 107,
+        "completion_tokens": 505,
+        "ttft_s": 0.05495020000671502,
+        "decode_s": 0.8006362000014633,
+        "wall_s": 0.8557512000115821
+      }
+    },
+    {
+      "id": "Mbpp/232",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 154,
+        "completion_tokens": 983,
+        "ttft_s": 0.058927300007781014,
+        "decode_s": 1.3719872999936342,
+        "wall_s": 1.4398682000028202
+      }
+    },
+    {
+      "id": "Mbpp/233",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 126,
+        "completion_tokens": 945,
+        "ttft_s": 0.05579810000199359,
+        "decode_s": 1.6300270000065211,
+        "wall_s": 1.6860095000010915
+      }
+    },
+    {
+      "id": "Mbpp/234",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 90,
+        "completion_tokens": 172,
+        "ttft_s": 0.037261100005707704,
+        "decode_s": 0.23173600000154693,
+        "wall_s": 0.26912630000151694
+      }
+    },
+    {
+      "id": "Mbpp/235",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 3443,
+        "ttft_s": 0.037444800007506274,
+        "decode_s": 6.944999500003178,
+        "wall_s": 6.990783500004909
+      }
+    },
+    {
+      "id": "Mbpp/237",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 160,
+        "completion_tokens": 726,
+        "ttft_s": 0.05739770000218414,
+        "decode_s": 1.1340442999935476,
+        "wall_s": 1.2003836000076262
+      }
+    },
+    {
+      "id": "Mbpp/238",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 428,
+        "ttft_s": 0.050673299992922693,
+        "decode_s": 0.7362676000047941,
+        "wall_s": 0.7870811000029789
+      }
+    },
+    {
+      "id": "Mbpp/239",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 132,
+        "completion_tokens": 1781,
+        "ttft_s": 0.05638530000578612,
+        "decode_s": 2.9841729999898234,
+        "wall_s": 3.0487697000062326
+      }
+    },
+    {
+      "id": "Mbpp/240",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 152,
+        "completion_tokens": 650,
+        "ttft_s": 0.05929590000596363,
+        "decode_s": 0.8690012000006391,
+        "wall_s": 0.9284359000012046
+      }
+    },
+    {
+      "id": "Mbpp/242",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 281,
+        "ttft_s": 0.05272629999672063,
+        "decode_s": 0.46875280000676867,
+        "wall_s": 0.5216001999942819
+      }
+    },
+    {
+      "id": "Mbpp/244",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 422,
+        "ttft_s": 0.03827020000608172,
+        "decode_s": 0.6928487999975914,
+        "wall_s": 0.7312400999944657
+      }
+    },
+    {
+      "id": "Mbpp/245",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 148,
+        "completion_tokens": 2144,
+        "ttft_s": 0.05774449999444187,
+        "decode_s": 3.3302949000062654,
+        "wall_s": 3.3882062999909976
+      }
+    },
+    {
+      "id": "Mbpp/247",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 101,
+        "completion_tokens": 3523,
+        "ttft_s": 0.055225200005224906,
+        "decode_s": 5.735398899996653,
+        "wall_s": 5.790750200001639
+      }
+    },
+    {
+      "id": "Mbpp/250",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 141,
+        "completion_tokens": 320,
+        "ttft_s": 0.044212000007973984,
+        "decode_s": 0.40771260000474285,
+        "wall_s": 0.4521025000140071
+      }
+    },
+    {
+      "id": "Mbpp/251",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 128,
+        "completion_tokens": 452,
+        "ttft_s": 0.05746999999973923,
+        "decode_s": 0.6198139000043739,
+        "wall_s": 0.6774202000087826
+      }
+    },
+    {
+      "id": "Mbpp/252",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 95,
+        "completion_tokens": 385,
+        "ttft_s": 0.053969800006598234,
+        "decode_s": 0.6251295999973081,
+        "wall_s": 0.6792377000092529
+      }
+    },
+    {
+      "id": "Mbpp/253",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 401,
+        "ttft_s": 0.03816250000090804,
+        "decode_s": 0.7331713000021409,
+        "wall_s": 0.7714769000012893
+      }
+    },
+    {
+      "id": "Mbpp/255",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 130,
+        "completion_tokens": 727,
+        "ttft_s": 0.0585241000080714,
+        "decode_s": 1.2525248999882024,
+        "wall_s": 1.3199291000055382
+      }
+    },
+    {
+      "id": "Mbpp/256",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 431,
+        "ttft_s": 0.05395410000346601,
+        "decode_s": 0.5576015999977244,
+        "wall_s": 0.6116787000064505
+      }
+    },
+    {
+      "id": "Mbpp/257",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 106,
+        "completion_tokens": 116,
+        "ttft_s": 0.038732899993192405,
+        "decode_s": 0.1402972000068985,
+        "wall_s": 0.17914749999181367
+      }
+    },
+    {
+      "id": "Mbpp/259",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 155,
+        "completion_tokens": 838,
+        "ttft_s": 0.0421280000009574,
+        "decode_s": 1.2989524000004167,
+        "wall_s": 1.3479573000076925
+      }
+    },
+    {
+      "id": "Mbpp/260",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 95,
+        "completion_tokens": 3598,
+        "ttft_s": 0.053321600003982894,
+        "decode_s": 9.525097999998252,
+        "wall_s": 9.587037600009353
+      }
+    },
+    {
+      "id": "Mbpp/261",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 127,
+        "completion_tokens": 889,
+        "ttft_s": 0.05659979999472853,
+        "decode_s": 1.4360488999955123,
+        "wall_s": 1.4993706999957794
+      }
+    },
+    {
+      "id": "Mbpp/262",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 156,
+        "completion_tokens": 295,
+        "ttft_s": 0.05779890000121668,
+        "decode_s": 0.4310078999988036,
+        "wall_s": 0.4889561000018148
+      }
+    },
+    {
+      "id": "Mbpp/264",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 90,
+        "completion_tokens": 572,
+        "ttft_s": 0.052924200004781596,
+        "decode_s": 0.9883025000017369,
+        "wall_s": 1.04137730000366
+      }
+    },
+    {
+      "id": "Mbpp/265",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 185,
+        "completion_tokens": 774,
+        "ttft_s": 0.05892239999957383,
+        "decode_s": 1.419850200007204,
+        "wall_s": 1.4789556000032462
+      }
+    },
+    {
+      "id": "Mbpp/266",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 95,
+        "completion_tokens": 190,
+        "ttft_s": 0.05397360000642948,
+        "decode_s": 0.2998747999954503,
+        "wall_s": 0.3540021000080742
+      }
+    },
+    {
+      "id": "Mbpp/267",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 421,
+        "ttft_s": 0.04322239999601152,
+        "decode_s": 0.5917650000046706,
+        "wall_s": 0.6351316999935079
+      }
+    },
+    {
+      "id": "Mbpp/268",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 90,
+        "completion_tokens": 543,
+        "ttft_s": 0.05335889999696519,
+        "decode_s": 0.7656592999992426,
+        "wall_s": 0.8191564000007929
+      }
+    },
+    {
+      "id": "Mbpp/269",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 87,
+        "completion_tokens": 119,
+        "ttft_s": 0.05249299999559298,
+        "decode_s": 0.17269930000475142,
+        "wall_s": 0.22533289999410044
+      }
+    },
+    {
+      "id": "Mbpp/270",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 115,
+        "completion_tokens": 387,
+        "ttft_s": 0.05623869999544695,
+        "decode_s": 0.6258215000125347,
+        "wall_s": 0.6821796000003815
+      }
+    },
+    {
+      "id": "Mbpp/271",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 111,
+        "completion_tokens": 984,
+        "ttft_s": 0.05565290000231471,
+        "decode_s": 1.4647776999918278,
+        "wall_s": 1.5205867000040598
+      }
+    },
+    {
+      "id": "Mbpp/272",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 138,
+        "completion_tokens": 454,
+        "ttft_s": 0.04656089999480173,
+        "decode_s": 0.6233599999977741,
+        "wall_s": 0.6701170000014827
+      }
+    },
+    {
+      "id": "Mbpp/273",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 131,
+        "completion_tokens": 388,
+        "ttft_s": 0.04338629999256227,
+        "decode_s": 0.5370537999988301,
+        "wall_s": 0.5805830000026617
+      }
+    },
+    {
+      "id": "Mbpp/274",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 599,
+        "ttft_s": 0.05631849999190308,
+        "decode_s": 0.9235825000068871,
+        "wall_s": 0.9800331000005826
+      }
+    },
+    {
+      "id": "Mbpp/276",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 128,
+        "completion_tokens": 373,
+        "ttft_s": 0.05395830000634305,
+        "decode_s": 0.5396074000018416,
+        "wall_s": 0.593718500007526
+      }
+    },
+    {
+      "id": "Mbpp/277",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 173,
+        "completion_tokens": 264,
+        "ttft_s": 0.05971109999518376,
+        "decode_s": 0.38587729999562725,
+        "wall_s": 0.44574809999903664
+      }
+    },
+    {
+      "id": "Mbpp/278",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 114,
+        "completion_tokens": 739,
+        "ttft_s": 0.05435289999877568,
+        "decode_s": 1.2563936000078684,
+        "wall_s": 1.3108891000010772
+      }
+    },
+    {
+      "id": "Mbpp/279",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 90,
+        "completion_tokens": 839,
+        "ttft_s": 0.052571899999747984,
+        "decode_s": 1.3711936000036076,
+        "wall_s": 1.4239393000025302
+      }
+    },
+    {
+      "id": "Mbpp/280",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 155,
+        "completion_tokens": 661,
+        "ttft_s": 0.057503199990605935,
+        "decode_s": 0.8735311000054935,
+        "wall_s": 0.9312114999920595
+      }
+    },
+    {
+      "id": "Mbpp/281",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 129,
+        "ttft_s": 0.054212399991229177,
+        "decode_s": 0.16557250000187196,
+        "wall_s": 0.21996649999346118
+      }
+    },
+    {
+      "id": "Mbpp/282",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 181,
+        "ttft_s": 0.057172700006049126,
+        "decode_s": 0.23720489999686833,
+        "wall_s": 0.2945142999960808
+      }
+    },
+    {
+      "id": "Mbpp/283",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 106,
+        "completion_tokens": 455,
+        "ttft_s": 0.05288399998971727,
+        "decode_s": 0.7713609000056749,
+        "wall_s": 0.8244164999923669
+      }
+    },
+    {
+      "id": "Mbpp/284",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 111,
+        "completion_tokens": 304,
+        "ttft_s": 0.03994449999299832,
+        "decode_s": 0.4419742000027327,
+        "wall_s": 0.48206070000014734
+      }
+    },
+    {
+      "id": "Mbpp/285",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 386,
+        "ttft_s": 0.05581369998981245,
+        "decode_s": 0.6027334000100382,
+        "wall_s": 0.6587131999986013
+      }
+    },
+    {
+      "id": "Mbpp/286",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 126,
+        "completion_tokens": 10289,
+        "ttft_s": 0.055818100008764304,
+        "decode_s": 23.7950783999986,
+        "wall_s": 23.851032300008228
+      }
+    },
+    {
+      "id": "Mbpp/287",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 296,
+        "ttft_s": 0.038310800009639934,
+        "decode_s": 0.3881877999956487,
+        "wall_s": 0.43314310000278056
+      }
+    },
+    {
+      "id": "Mbpp/290",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 135,
+        "completion_tokens": 720,
+        "ttft_s": 0.056958100001793355,
+        "decode_s": 1.0866774000023725,
+        "wall_s": 1.1438110000017332
+      }
+    },
+    {
+      "id": "Mbpp/292",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 155,
+        "ttft_s": 0.049818999992567115,
+        "decode_s": 0.253427500007092,
+        "wall_s": 0.3033695999911288
+      }
+    },
+    {
+      "id": "Mbpp/293",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 108,
+        "completion_tokens": 770,
+        "ttft_s": 0.04187720001209527,
+        "decode_s": 1.1938138999976218,
+        "wall_s": 1.2419676999998046
+      }
+    },
+    {
+      "id": "Mbpp/294",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 575,
+        "ttft_s": 0.03987149999011308,
+        "decode_s": 0.9854135000059614,
+        "wall_s": 1.025401899998542
+      }
+    },
+    {
+      "id": "Mbpp/296",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 859,
+        "ttft_s": 0.0378286999912234,
+        "decode_s": 1.1874970000062604,
+        "wall_s": 1.2322424000012688
+      }
+    },
+    {
+      "id": "Mbpp/297",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 190,
+        "completion_tokens": 545,
+        "ttft_s": 0.05865819999598898,
+        "decode_s": 0.6394473999971524,
+        "wall_s": 0.6982156000012765
+      }
+    },
+    {
+      "id": "Mbpp/299",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 137,
+        "completion_tokens": 397,
+        "ttft_s": 0.06006300001172349,
+        "decode_s": 0.6229022999905283,
+        "wall_s": 0.6831023000122514
+      }
+    },
+    {
+      "id": "Mbpp/300",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 123,
+        "completion_tokens": 972,
+        "ttft_s": 0.040266199997859076,
+        "decode_s": 1.537361000009696,
+        "wall_s": 1.577805699998862
+      }
+    },
+    {
+      "id": "Mbpp/301",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 549,
+        "ttft_s": 0.054466899993713014,
+        "decode_s": 0.8432842000038363,
+        "wall_s": 0.8979040999984136
+      }
+    },
+    {
+      "id": "Mbpp/305",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 729,
+        "ttft_s": 0.054242900005192496,
+        "decode_s": 1.3060835999931442,
+        "wall_s": 1.3604939999931958
+      }
+    },
+    {
+      "id": "Mbpp/306",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 149,
+        "completion_tokens": 1781,
+        "ttft_s": 0.058158300002105534,
+        "decode_s": 3.171890400000848,
+        "wall_s": 3.230187399996794
+      }
+    },
+    {
+      "id": "Mbpp/308",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 143,
+        "completion_tokens": 1136,
+        "ttft_s": 0.058765800000401214,
+        "decode_s": 1.8060960000002524,
+        "wall_s": 1.8737851999903796
+      }
+    },
+    {
+      "id": "Mbpp/309",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 131,
+        "ttft_s": 0.03682569999364205,
+        "decode_s": 0.1601597000117181,
+        "wall_s": 0.19712300000537653
+      }
+    },
+    {
+      "id": "Mbpp/310",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 117,
+        "completion_tokens": 469,
+        "ttft_s": 0.04034379999211524,
+        "decode_s": 0.8060805999994045,
+        "wall_s": 0.8465724999987287
+      }
+    },
+    {
+      "id": "Mbpp/311",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 1350,
+        "ttft_s": 0.05357879999792203,
+        "decode_s": 2.519812600003206,
+        "wall_s": 2.5735462000011466
+      }
+    },
+    {
+      "id": "Mbpp/312",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 120,
+        "completion_tokens": 290,
+        "ttft_s": 0.05684670001210179,
+        "decode_s": 0.3979988999926718,
+        "wall_s": 0.4549937999981921
+      }
+    },
+    {
+      "id": "Mbpp/388",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 433,
+        "ttft_s": 0.05741070001386106,
+        "decode_s": 0.6970025999908103,
+        "wall_s": 0.754528500008746
+      }
+    },
+    {
+      "id": "Mbpp/389",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 452,
+        "ttft_s": 0.0382374000037089,
+        "decode_s": 0.5925647999974899,
+        "wall_s": 0.6309440000040922
+      }
+    },
+    {
+      "id": "Mbpp/390",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 118,
+        "completion_tokens": 439,
+        "ttft_s": 0.04005940000934061,
+        "decode_s": 0.7595956000004662,
+        "wall_s": 0.7997991000011098
+      }
+    },
+    {
+      "id": "Mbpp/391",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 207,
+        "completion_tokens": 509,
+        "ttft_s": 0.06106579999323003,
+        "decode_s": 0.6684379999933299,
+        "wall_s": 0.7362226999975974
+      }
+    },
+    {
+      "id": "Mbpp/392",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 126,
+        "completion_tokens": 1779,
+        "ttft_s": 0.053950600005919114,
+        "decode_s": 2.4960139999893727,
+        "wall_s": 2.550108600000385
+      }
+    },
+    {
+      "id": "Mbpp/394",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 375,
+        "ttft_s": 0.0538929000031203,
+        "decode_s": 0.5501942999981111,
+        "wall_s": 0.6042526000092039
+      }
+    },
+    {
+      "id": "Mbpp/395",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 401,
+        "ttft_s": 0.050616900000022724,
+        "decode_s": 0.6209619000001112,
+        "wall_s": 0.6717520000092918
+      }
+    },
+    {
+      "id": "Mbpp/397",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 95,
+        "completion_tokens": 247,
+        "ttft_s": 0.03801679999742191,
+        "decode_s": 0.34494270000141114,
+        "wall_s": 0.383094799995888
+      }
+    },
+    {
+      "id": "Mbpp/398",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 445,
+        "ttft_s": 0.058149199991021305,
+        "decode_s": 0.7212303000123939,
+        "wall_s": 0.7795252999931108
+      }
+    },
+    {
+      "id": "Mbpp/404",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 89,
+        "completion_tokens": 138,
+        "ttft_s": 0.05237199999100994,
+        "decode_s": 0.17515750000893604,
+        "wall_s": 0.22770770000352059
+      }
+    },
+    {
+      "id": "Mbpp/405",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 119,
+        "completion_tokens": 225,
+        "ttft_s": 0.05447380000259727,
+        "decode_s": 0.308779200000572,
+        "wall_s": 0.363418000008096
+      }
+    },
+    {
+      "id": "Mbpp/406",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 244,
+        "ttft_s": 0.03805469999497291,
+        "decode_s": 0.36739879999367986,
+        "wall_s": 0.40560239998740144
+      }
+    },
+    {
+      "id": "Mbpp/409",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 116,
+        "completion_tokens": 479,
+        "ttft_s": 0.05582960000901949,
+        "decode_s": 0.743168400003924,
+        "wall_s": 0.7991419000027236
+      }
+    },
+    {
+      "id": "Mbpp/410",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 926,
+        "ttft_s": 0.03869240000494756,
+        "decode_s": 1.7221101999894017,
+        "wall_s": 1.7609997999970801
+      }
+    },
+    {
+      "id": "Mbpp/412",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 172,
+        "ttft_s": 0.05259249999653548,
+        "decode_s": 0.26378390000900254,
+        "wall_s": 0.31653510000614915
+      }
+    },
+    {
+      "id": "Mbpp/413",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 163,
+        "completion_tokens": 506,
+        "ttft_s": 0.05756210000254214,
+        "decode_s": 0.6628582999983337,
+        "wall_s": 0.7205620999884559
+      }
+    },
+    {
+      "id": "Mbpp/414",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 407,
+        "ttft_s": 0.053021600004285574,
+        "decode_s": 0.5941282999992836,
+        "wall_s": 0.6472872000013012
+      }
+    },
+    {
+      "id": "Mbpp/415",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 111,
+        "completion_tokens": 624,
+        "ttft_s": 0.03926590000628494,
+        "decode_s": 1.0446404999966035,
+        "wall_s": 1.0840848999941954
+      }
+    },
+    {
+      "id": "Mbpp/418",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 108,
+        "completion_tokens": 348,
+        "ttft_s": 0.05376740000792779,
+        "decode_s": 0.5426046999928076,
+        "wall_s": 0.5965595000016037
+      }
+    },
+    {
+      "id": "Mbpp/419",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 158,
+        "completion_tokens": 600,
+        "ttft_s": 0.057507100005750544,
+        "decode_s": 0.8352473999984795,
+        "wall_s": 0.8929080999951111
+      }
+    },
+    {
+      "id": "Mbpp/420",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 535,
+        "ttft_s": 0.053036199999041855,
+        "decode_s": 0.8316966999991564,
+        "wall_s": 0.8848538000020199
+      }
+    },
+    {
+      "id": "Mbpp/421",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 107,
+        "completion_tokens": 334,
+        "ttft_s": 0.05418340000323951,
+        "decode_s": 0.5342691999976523,
+        "wall_s": 0.5886513000004925
+      }
+    },
+    {
+      "id": "Mbpp/422",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 98,
+        "completion_tokens": 356,
+        "ttft_s": 0.05534069999703206,
+        "decode_s": 0.5282335999945644,
+        "wall_s": 0.583723599993391
+      }
+    },
+    {
+      "id": "Mbpp/424",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 110,
+        "completion_tokens": 273,
+        "ttft_s": 0.05887419999635313,
+        "decode_s": 0.37559159999364056,
+        "wall_s": 0.4346095999935642
+      }
+    },
+    {
+      "id": "Mbpp/425",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 119,
+        "completion_tokens": 344,
+        "ttft_s": 0.0544034000049578,
+        "decode_s": 0.4833502999972552,
+        "wall_s": 0.5378947000135668
+      }
+    },
+    {
+      "id": "Mbpp/426",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 121,
+        "completion_tokens": 358,
+        "ttft_s": 0.04300179998972453,
+        "decode_s": 0.44895820000965614,
+        "wall_s": 0.49870679999003187
+      }
+    },
+    {
+      "id": "Mbpp/427",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 114,
+        "completion_tokens": 236,
+        "ttft_s": 0.05545309999433812,
+        "decode_s": 0.3416118000022834,
+        "wall_s": 0.39721309999004006
+      }
+    },
+    {
+      "id": "Mbpp/428",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 156,
+        "completion_tokens": 735,
+        "ttft_s": 0.05702170000586193,
+        "decode_s": 1.1798665999958757,
+        "wall_s": 1.2370422999956645
+      }
+    },
+    {
+      "id": "Mbpp/429",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 124,
+        "completion_tokens": 395,
+        "ttft_s": 0.05641319999995176,
+        "decode_s": 0.5628658999921754,
+        "wall_s": 0.6194470999907935
+      }
+    },
+    {
+      "id": "Mbpp/430",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 11417,
+        "ttft_s": 0.051359799996134825,
+        "decode_s": 24.178265599999577,
+        "wall_s": 24.22976899999776
+      }
+    },
+    {
+      "id": "Mbpp/432",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 1558,
+        "ttft_s": 0.054548999993130565,
+        "decode_s": 2.976871300008497,
+        "wall_s": 3.031570899998769
+      }
+    },
+    {
+      "id": "Mbpp/433",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 388,
+        "ttft_s": 0.055291399999987334,
+        "decode_s": 0.6087274000019534,
+        "wall_s": 0.6641560999996727
+      }
+    },
+    {
+      "id": "Mbpp/435",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 142,
+        "ttft_s": 0.03745439999329392,
+        "decode_s": 0.2759982999996282,
+        "wall_s": 0.3136017999931937
+      }
+    },
+    {
+      "id": "Mbpp/436",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 130,
+        "ttft_s": 0.05523019999964163,
+        "decode_s": 0.17551289999391884,
+        "wall_s": 0.2308842999918852
+      }
+    },
+    {
+      "id": "Mbpp/437",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 88,
+        "completion_tokens": 640,
+        "ttft_s": 0.040046999987680465,
+        "decode_s": 1.1209009000012884,
+        "wall_s": 1.1610672999959206
+      }
+    },
+    {
+      "id": "Mbpp/439",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 193,
+        "ttft_s": 0.04012730000249576,
+        "decode_s": 0.2668171999976039,
+        "wall_s": 0.3070891999959713
+      }
+    },
+    {
+      "id": "Mbpp/440",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 2806,
+        "ttft_s": 0.05866160000732634,
+        "decode_s": 5.705362299995613,
+        "wall_s": 5.7641723999986425
+      }
+    },
+    {
+      "id": "Mbpp/441",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 167,
+        "ttft_s": 0.05336439999518916,
+        "decode_s": 0.24429020000388846,
+        "wall_s": 0.29779929999494925
+      }
+    },
+    {
+      "id": "Mbpp/445",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 167,
+        "completion_tokens": 437,
+        "ttft_s": 0.044636299993726425,
+        "decode_s": 0.7150517999980366,
+        "wall_s": 0.7598051999957534
+      }
+    },
+    {
+      "id": "Mbpp/446",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 115,
+        "completion_tokens": 289,
+        "ttft_s": 0.05589699999836739,
+        "decode_s": 0.4245377000042936,
+        "wall_s": 0.48058920000039507
+      }
+    },
+    {
+      "id": "Mbpp/447",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 159,
+        "completion_tokens": 295,
+        "ttft_s": 0.061155400006100535,
+        "decode_s": 0.3816944999998668,
+        "wall_s": 0.44302400000742637
+      }
+    },
+    {
+      "id": "Mbpp/448",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 90,
+        "completion_tokens": 2030,
+        "ttft_s": 0.03894889999355655,
+        "decode_s": 3.279069800002617,
+        "wall_s": 3.3266016999987187
+      }
+    },
+    {
+      "id": "Mbpp/450",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 112,
+        "completion_tokens": 265,
+        "ttft_s": 0.053951199995935895,
+        "decode_s": 0.3991723999934038,
+        "wall_s": 0.4532609999878332
+      }
+    },
+    {
+      "id": "Mbpp/451",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 95,
+        "completion_tokens": 113,
+        "ttft_s": 0.052698599989525974,
+        "decode_s": 0.22996209999837447,
+        "wall_s": 0.28943959999014623
+      }
+    },
+    {
+      "id": "Mbpp/453",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 256,
+        "ttft_s": 0.05631139999604784,
+        "decode_s": 0.37036519999674056,
+        "wall_s": 0.43345480000425596
+      }
+    },
+    {
+      "id": "Mbpp/454",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 89,
+        "completion_tokens": 1112,
+        "ttft_s": 0.03741160000208765,
+        "decode_s": 2.2374429000046803,
+        "wall_s": 2.275009700009832
+      }
+    },
+    {
+      "id": "Mbpp/455",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 95,
+        "completion_tokens": 388,
+        "ttft_s": 0.03825969999888912,
+        "decode_s": 0.571840799995698,
+        "wall_s": 0.6102341000078013
+      }
+    },
+    {
+      "id": "Mbpp/456",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 126,
+        "completion_tokens": 237,
+        "ttft_s": 0.03984230000060052,
+        "decode_s": 0.30924119999690447,
+        "wall_s": 0.34922969999024644
+      }
+    },
+    {
+      "id": "Mbpp/457",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 338,
+        "ttft_s": 0.055259300002944656,
+        "decode_s": 0.5527082000044174,
+        "wall_s": 0.6081657000031555
+      }
+    },
+    {
+      "id": "Mbpp/458",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 127,
+        "ttft_s": 0.052131499993265606,
+        "decode_s": 0.16896589999669231,
+        "wall_s": 0.22122739999031182
+      }
+    },
+    {
+      "id": "Mbpp/459",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 712,
+        "ttft_s": 0.041847600004985,
+        "decode_s": 1.165900199994212,
+        "wall_s": 1.2079222000029404
+      }
+    },
+    {
+      "id": "Mbpp/460",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 119,
+        "completion_tokens": 138,
+        "ttft_s": 0.0554956999985734,
+        "decode_s": 0.16319439999642782,
+        "wall_s": 0.22649499999533873
+      }
+    },
+    {
+      "id": "Mbpp/462",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 197,
+        "completion_tokens": 1124,
+        "ttft_s": 0.04757719999179244,
+        "decode_s": 1.8134380999981659,
+        "wall_s": 1.8611554999952205
+      }
+    },
+    {
+      "id": "Mbpp/463",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 113,
+        "completion_tokens": 899,
+        "ttft_s": 0.039549900000565685,
+        "decode_s": 1.453668899994227,
+        "wall_s": 1.4933328999904916
+      }
+    },
+    {
+      "id": "Mbpp/465",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 117,
+        "completion_tokens": 594,
+        "ttft_s": 0.05800509999971837,
+        "decode_s": 0.9895164000045042,
+        "wall_s": 1.0477108000050066
+      }
+    },
+    {
+      "id": "Mbpp/468",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 119,
+        "completion_tokens": 4653,
+        "ttft_s": 0.05613870000524912,
+        "decode_s": 8.969640399998752,
+        "wall_s": 9.025972200004617
+      }
+    },
+    {
+      "id": "Mbpp/470",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 120,
+        "completion_tokens": 341,
+        "ttft_s": 0.057449100000667386,
+        "decode_s": 0.5057969999907073,
+        "wall_s": 0.5634273000032408
+      }
+    },
+    {
+      "id": "Mbpp/471",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 116,
+        "completion_tokens": 657,
+        "ttft_s": 0.053986700004315935,
+        "decode_s": 0.9621292999945581,
+        "wall_s": 1.0162719000072684
+      }
+    },
+    {
+      "id": "Mbpp/472",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 527,
+        "ttft_s": 0.03760310000507161,
+        "decode_s": 0.8533192999893799,
+        "wall_s": 0.8910886999947252
+      }
+    },
+    {
+      "id": "Mbpp/473",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 160,
+        "completion_tokens": 721,
+        "ttft_s": 0.056843800004571676,
+        "decode_s": 1.1402153000090038,
+        "wall_s": 1.1972074000077555
+      }
+    },
+    {
+      "id": "Mbpp/474",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 253,
+        "ttft_s": 0.05296279999311082,
+        "decode_s": 0.4076243000017712,
+        "wall_s": 0.46076479999464937
+      }
+    },
+    {
+      "id": "Mbpp/475",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 123,
+        "completion_tokens": 330,
+        "ttft_s": 0.05809700000099838,
+        "decode_s": 0.4797418999951333,
+        "wall_s": 0.5380326000013156
+      }
+    },
+    {
+      "id": "Mbpp/476",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 186,
+        "ttft_s": 0.0557486999896355,
+        "decode_s": 0.277771400011261,
+        "wall_s": 0.33363559999270365
+      }
+    },
+    {
+      "id": "Mbpp/477",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 80,
+        "ttft_s": 0.051680800010217354,
+        "decode_s": 0.10181319998810068,
+        "wall_s": 0.15363950000028126
+      }
+    },
+    {
+      "id": "Mbpp/478",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 297,
+        "ttft_s": 0.04060980000940617,
+        "decode_s": 0.5086578999907942,
+        "wall_s": 0.549413500004448
+      }
+    },
+    {
+      "id": "Mbpp/479",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 277,
+        "ttft_s": 0.05180449999170378,
+        "decode_s": 0.4192780000012135,
+        "wall_s": 0.47126949999073986
+      }
+    },
+    {
+      "id": "Mbpp/554",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 107,
+        "completion_tokens": 310,
+        "ttft_s": 0.05450899999414105,
+        "decode_s": 0.4309512000036193,
+        "wall_s": 0.49188479999429546
+      }
+    },
+    {
+      "id": "Mbpp/555",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 105,
+        "completion_tokens": 495,
+        "ttft_s": 0.041062799995415844,
+        "decode_s": 0.7217072000057669,
+        "wall_s": 0.7629332999931648
+      }
+    },
+    {
+      "id": "Mbpp/556",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 105,
+        "completion_tokens": 493,
+        "ttft_s": 0.05296490000910126,
+        "decode_s": 0.7353395999962231,
+        "wall_s": 0.7884303000028012
+      }
+    },
+    {
+      "id": "Mbpp/557",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 285,
+        "ttft_s": 0.05202030000509694,
+        "decode_s": 0.4727329000015743,
+        "wall_s": 0.5249284000019543
+      }
+    },
+    {
+      "id": "Mbpp/558",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 609,
+        "ttft_s": 0.03630680000060238,
+        "decode_s": 0.9886992999963695,
+        "wall_s": 1.0251476999983424
+      }
+    },
+    {
+      "id": "Mbpp/559",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 119,
+        "completion_tokens": 3476,
+        "ttft_s": 0.040769100000034086,
+        "decode_s": 7.06431239999074,
+        "wall_s": 7.105260399999679
+      }
+    },
+    {
+      "id": "Mbpp/560",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 136,
+        "completion_tokens": 214,
+        "ttft_s": 0.05660799999895971,
+        "decode_s": 0.2824045000015758,
+        "wall_s": 0.339169300001231
+      }
+    },
+    {
+      "id": "Mbpp/562",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 209,
+        "ttft_s": 0.056088199999067,
+        "decode_s": 0.3307696000119904,
+        "wall_s": 0.3869791000033729
+      }
+    },
+    {
+      "id": "Mbpp/563",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 891,
+        "ttft_s": 0.05720650000148453,
+        "decode_s": 1.4745814000052633,
+        "wall_s": 1.5319266000005882
+      }
+    },
+    {
+      "id": "Mbpp/564",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 107,
+        "completion_tokens": 595,
+        "ttft_s": 0.03961320000234991,
+        "decode_s": 0.9415939999889815,
+        "wall_s": 0.981355199997779
+      }
+    },
+    {
+      "id": "Mbpp/565",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 123,
+        "ttft_s": 0.038252800004556775,
+        "decode_s": 0.17305199999827892,
+        "wall_s": 0.21148369999718852
+      }
+    },
+    {
+      "id": "Mbpp/566",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 174,
+        "ttft_s": 0.039622399999643676,
+        "decode_s": 0.216030800002045,
+        "wall_s": 0.25583300000289455
+      }
+    },
+    {
+      "id": "Mbpp/567",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 112,
+        "completion_tokens": 473,
+        "ttft_s": 0.037791499999002554,
+        "decode_s": 0.6439316000032704,
+        "wall_s": 0.6818605000007665
+      }
+    },
+    {
+      "id": "Mbpp/568",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 125,
+        "ttft_s": 0.0379421999969054,
+        "decode_s": 0.1664740999985952,
+        "wall_s": 0.20455130000482313
+      }
+    },
+    {
+      "id": "Mbpp/569",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 131,
+        "completion_tokens": 545,
+        "ttft_s": 0.05617119999078568,
+        "decode_s": 0.8425802999990992,
+        "wall_s": 0.8989250000013271
+      }
+    },
+    {
+      "id": "Mbpp/572",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 111,
+        "completion_tokens": 491,
+        "ttft_s": 0.053906600005575456,
+        "decode_s": 0.7997185999993235,
+        "wall_s": 0.8624387000018032
+      }
+    },
+    {
+      "id": "Mbpp/573",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 131,
+        "completion_tokens": 689,
+        "ttft_s": 0.057042400003410876,
+        "decode_s": 1.0226497999974526,
+        "wall_s": 1.079841300001135
+      }
+    },
+    {
+      "id": "Mbpp/576",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 512,
+        "ttft_s": 0.05502280000655446,
+        "decode_s": 0.8518126999988453,
+        "wall_s": 0.9069878000009339
+      }
+    },
+    {
+      "id": "Mbpp/577",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 486,
+        "ttft_s": 0.051194400002714247,
+        "decode_s": 0.7498564999987138,
+        "wall_s": 0.8012260999967111
+      }
+    },
+    {
+      "id": "Mbpp/578",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 238,
+        "completion_tokens": 666,
+        "ttft_s": 0.06044869999459479,
+        "decode_s": 1.1029329000011785,
+        "wall_s": 1.172264599998016
+      }
+    },
+    {
+      "id": "Mbpp/579",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 126,
+        "completion_tokens": 663,
+        "ttft_s": 0.05533380000269972,
+        "decode_s": 1.0031134000018938,
+        "wall_s": 1.0586414999997942
+      }
+    },
+    {
+      "id": "Mbpp/580",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 126,
+        "completion_tokens": 861,
+        "ttft_s": 0.04179109999677166,
+        "decode_s": 1.4264010000042617,
+        "wall_s": 1.4762677999970037
+      }
+    },
+    {
+      "id": "Mbpp/581",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 101,
+        "completion_tokens": 578,
+        "ttft_s": 0.0553821999928914,
+        "decode_s": 1.0244279000035021,
+        "wall_s": 1.0799814999918453
+      }
+    },
+    {
+      "id": "Mbpp/583",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 90,
+        "completion_tokens": 980,
+        "ttft_s": 0.03731770000013057,
+        "decode_s": 1.4340620000002673,
+        "wall_s": 1.471541899998556
+      }
+    },
+    {
+      "id": "Mbpp/585",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 145,
+        "completion_tokens": 646,
+        "ttft_s": 0.04321400000480935,
+        "decode_s": 1.05252539999492,
+        "wall_s": 1.0958888000022853
+      }
+    },
+    {
+      "id": "Mbpp/586",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 131,
+        "completion_tokens": 451,
+        "ttft_s": 0.05772579999756999,
+        "decode_s": 0.6010496999952011,
+        "wall_s": 0.6589057999954093
+      }
+    },
+    {
+      "id": "Mbpp/587",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 121,
+        "completion_tokens": 134,
+        "ttft_s": 0.05827379999391269,
+        "decode_s": 0.17564460000721738,
+        "wall_s": 0.24157749999722
+      }
+    },
+    {
+      "id": "Mbpp/588",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 145,
+        "ttft_s": 0.05366039999353234,
+        "decode_s": 0.2122125000023516,
+        "wall_s": 0.26601279999886174
+      }
+    },
+    {
+      "id": "Mbpp/589",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 106,
+        "completion_tokens": 722,
+        "ttft_s": 0.0412064999982249,
+        "decode_s": 1.1203619000007166,
+        "wall_s": 1.16177739998966
+      }
+    },
+    {
+      "id": "Mbpp/590",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 138,
+        "completion_tokens": 3078,
+        "ttft_s": 0.06008550000842661,
+        "decode_s": 7.063742400001502,
+        "wall_s": 7.123975100010284
+      }
+    },
+    {
+      "id": "Mbpp/591",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 124,
+        "completion_tokens": 214,
+        "ttft_s": 0.05529210000531748,
+        "decode_s": 0.2884448999975575,
+        "wall_s": 0.34390400000847876
+      }
+    },
+    {
+      "id": "Mbpp/592",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 630,
+        "ttft_s": 0.053740799994557165,
+        "decode_s": 0.9289311000029556,
+        "wall_s": 0.9828240999922855
+      }
+    },
+    {
+      "id": "Mbpp/593",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 113,
+        "completion_tokens": 457,
+        "ttft_s": 0.05587179999565706,
+        "decode_s": 0.7985047999973176,
+        "wall_s": 0.8545332000066992
+      }
+    },
+    {
+      "id": "Mbpp/594",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 724,
+        "ttft_s": 0.05423259999952279,
+        "decode_s": 1.0865095000044676,
+        "wall_s": 1.1408973000070546
+      }
+    },
+    {
+      "id": "Mbpp/596",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 125,
+        "completion_tokens": 348,
+        "ttft_s": 0.042388100002426654,
+        "decode_s": 0.5579546999942977,
+        "wall_s": 0.6005148999975063
+      }
+    },
+    {
+      "id": "Mbpp/597",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 120,
+        "completion_tokens": 1102,
+        "ttft_s": 0.053585000001476146,
+        "decode_s": 1.6147683999879519,
+        "wall_s": 1.675237699993886
+      }
+    },
+    {
+      "id": "Mbpp/598",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 607,
+        "ttft_s": 0.03755569999339059,
+        "decode_s": 0.8823090000078082,
+        "wall_s": 0.9200648999976693
+      }
+    },
+    {
+      "id": "Mbpp/599",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 565,
+        "ttft_s": 0.053454799999599345,
+        "decode_s": 0.7998737999878358,
+        "wall_s": 0.8534721999894828
+      }
+    },
+    {
+      "id": "Mbpp/600",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 139,
+        "ttft_s": 0.052250199994887225,
+        "decode_s": 0.19066140000359155,
+        "wall_s": 0.2431027999991784
+      }
+    },
+    {
+      "id": "Mbpp/602",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 95,
+        "completion_tokens": 360,
+        "ttft_s": 0.05249560000083875,
+        "decode_s": 0.6218726000079187,
+        "wall_s": 0.6745426999987103
+      }
+    },
+    {
+      "id": "Mbpp/603",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 110,
+        "completion_tokens": 5231,
+        "ttft_s": 0.05389450000075158,
+        "decode_s": 11.428467799996724,
+        "wall_s": 11.48251609998988
+      }
+    },
+    {
+      "id": "Mbpp/604",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 121,
+        "ttft_s": 0.05339470000762958,
+        "decode_s": 0.23574429999280255,
+        "wall_s": 0.2892783999996027
+      }
+    },
+    {
+      "id": "Mbpp/605",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 89,
+        "completion_tokens": 359,
+        "ttft_s": 0.037944599986076355,
+        "decode_s": 0.488965200012899,
+        "wall_s": 0.5270773999945959
+      }
+    },
+    {
+      "id": "Mbpp/606",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 528,
+        "ttft_s": 0.05623139999806881,
+        "decode_s": 0.8093141999997897,
+        "wall_s": 0.8656712999945739
+      }
+    },
+    {
+      "id": "Mbpp/607",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 125,
+        "completion_tokens": 598,
+        "ttft_s": 0.0587795999890659,
+        "decode_s": 1.0075055000052089,
+        "wall_s": 1.0664491999923484
+      }
+    },
+    {
+      "id": "Mbpp/608",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 86,
+        "completion_tokens": 1811,
+        "ttft_s": 0.05315070001233835,
+        "decode_s": 2.957274000000325,
+        "wall_s": 3.0105668000032892
+      }
+    },
+    {
+      "id": "Mbpp/610",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 137,
+        "completion_tokens": 487,
+        "ttft_s": 0.043730300007155165,
+        "decode_s": 0.7555515999993077,
+        "wall_s": 0.7994490999990376
+      }
+    },
+    {
+      "id": "Mbpp/611",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 129,
+        "completion_tokens": 387,
+        "ttft_s": 0.057178599992766976,
+        "decode_s": 0.5293979999987641,
+        "wall_s": 0.5867013999959454
+      }
+    },
+    {
+      "id": "Mbpp/612",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 152,
+        "completion_tokens": 474,
+        "ttft_s": 0.05938869999954477,
+        "decode_s": 0.7011626000021352,
+        "wall_s": 0.7607278000068618
+      }
+    },
+    {
+      "id": "Mbpp/614",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 118,
+        "completion_tokens": 184,
+        "ttft_s": 0.05471019999822602,
+        "decode_s": 0.2782177000044612,
+        "wall_s": 0.3330889999924693
+      }
+    },
+    {
+      "id": "Mbpp/615",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 178,
+        "completion_tokens": 1357,
+        "ttft_s": 0.04240679999929853,
+        "decode_s": 2.203727500003879,
+        "wall_s": 2.2463003000011668
+      }
+    },
+    {
+      "id": "Mbpp/616",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 127,
+        "completion_tokens": 289,
+        "ttft_s": 0.056894900000770576,
+        "decode_s": 0.3919298999971943,
+        "wall_s": 0.44896280000102706
+      }
+    },
+    {
+      "id": "Mbpp/618",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 108,
+        "completion_tokens": 253,
+        "ttft_s": 0.05313960000057705,
+        "decode_s": 0.35061880000284873,
+        "wall_s": 0.4038871999946423
+      }
+    },
+    {
+      "id": "Mbpp/619",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 124,
+        "completion_tokens": 678,
+        "ttft_s": 0.057159699994372204,
+        "decode_s": 1.1276550000038696,
+        "wall_s": 1.1927206999971531
+      }
+    },
+    {
+      "id": "Mbpp/620",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 118,
+        "completion_tokens": 1079,
+        "ttft_s": 0.03948069999751169,
+        "decode_s": 1.8781928999960655,
+        "wall_s": 1.9245492999907583
+      }
+    },
+    {
+      "id": "Mbpp/622",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 132,
+        "completion_tokens": 1079,
+        "ttft_s": 0.058172300006845035,
+        "decode_s": 1.563435699994443,
+        "wall_s": 1.6217055000015534
+      }
+    },
+    {
+      "id": "Mbpp/623",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 157,
+        "completion_tokens": 480,
+        "ttft_s": 0.059530099999392405,
+        "decode_s": 0.6049528000003193,
+        "wall_s": 0.6646114000031957
+      }
+    },
+    {
+      "id": "Mbpp/624",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 88,
+        "completion_tokens": 95,
+        "ttft_s": 0.05179120000684634,
+        "decode_s": 0.14611619999050163,
+        "wall_s": 0.19806530000641942
+      }
+    },
+    {
+      "id": "Mbpp/626",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 532,
+        "ttft_s": 0.055327699999907054,
+        "decode_s": 0.8526042000012239,
+        "wall_s": 0.9080928000039421
+      }
+    },
+    {
+      "id": "Mbpp/628",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 111,
+        "completion_tokens": 236,
+        "ttft_s": 0.039233000003150664,
+        "decode_s": 0.414925500008394,
+        "wall_s": 0.45429980001063086
+      }
+    },
+    {
+      "id": "Mbpp/629",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 225,
+        "ttft_s": 0.05492249999952037,
+        "decode_s": 0.33448849999695085,
+        "wall_s": 0.3960958999959985
+      }
+    },
+    {
+      "id": "Mbpp/630",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 146,
+        "completion_tokens": 696,
+        "ttft_s": 0.056348999991314486,
+        "decode_s": 1.017600000006496,
+        "wall_s": 1.0740758999891113
+      }
+    },
+    {
+      "id": "Mbpp/631",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 105,
+        "completion_tokens": 999,
+        "ttft_s": 0.039480399995227344,
+        "decode_s": 1.8247732000018004,
+        "wall_s": 1.8644128000014462
+      }
+    },
+    {
+      "id": "Mbpp/632",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 113,
+        "completion_tokens": 385,
+        "ttft_s": 0.0568288000067696,
+        "decode_s": 0.5582450999936555,
+        "wall_s": 0.6152182000078028
+      }
+    },
+    {
+      "id": "Mbpp/633",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 107,
+        "completion_tokens": 441,
+        "ttft_s": 0.0394594999961555,
+        "decode_s": 0.6467493000091054,
+        "wall_s": 0.6863535000011325
+      }
+    },
+    {
+      "id": "Mbpp/635",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 139,
+        "completion_tokens": 746,
+        "ttft_s": 0.05965569999534637,
+        "decode_s": 0.982152100012172,
+        "wall_s": 1.041949399994337
+      }
+    },
+    {
+      "id": "Mbpp/637",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 101,
+        "completion_tokens": 213,
+        "ttft_s": 0.05299879999074619,
+        "decode_s": 0.33671180000237655,
+        "wall_s": 0.3898742999881506
+      }
+    },
+    {
+      "id": "Mbpp/638",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 756,
+        "ttft_s": 0.05965690000448376,
+        "decode_s": 1.1784983999968972,
+        "wall_s": 1.2382901999953901
+      }
+    },
+    {
+      "id": "Mbpp/639",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 125,
+        "completion_tokens": 215,
+        "ttft_s": 0.055671299996902235,
+        "decode_s": 0.33877610000490677,
+        "wall_s": 0.3945850000018254
+      }
+    },
+    {
+      "id": "Mbpp/641",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 1027,
+        "ttft_s": 0.03774679999332875,
+        "decode_s": 1.911095400006161,
+        "wall_s": 1.9489901999913855
+      }
+    },
+    {
+      "id": "Mbpp/643",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 102,
+        "completion_tokens": 2081,
+        "ttft_s": 0.053762899988214485,
+        "decode_s": 4.113440300003276,
+        "wall_s": 4.167370499999379
+      }
+    },
+    {
+      "id": "Mbpp/644",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 125,
+        "completion_tokens": 407,
+        "ttft_s": 0.040539000008720905,
+        "decode_s": 0.5939169000048423,
+        "wall_s": 0.6345917000144254
+      }
+    },
+    {
+      "id": "Mbpp/720",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 151,
+        "completion_tokens": 232,
+        "ttft_s": 0.05826219999289606,
+        "decode_s": 0.3709285000077216,
+        "wall_s": 0.4293423999915831
+      }
+    },
+    {
+      "id": "Mbpp/721",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 190,
+        "completion_tokens": 1570,
+        "ttft_s": 0.05926259999978356,
+        "decode_s": 2.4315658999985317,
+        "wall_s": 2.4977356999879703
+      }
+    },
+    {
+      "id": "Mbpp/722",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 202,
+        "completion_tokens": 910,
+        "ttft_s": 0.0609147000068333,
+        "decode_s": 1.5913265999988653,
+        "wall_s": 1.659121500008041
+      }
+    },
+    {
+      "id": "Mbpp/723",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 145,
+        "completion_tokens": 409,
+        "ttft_s": 0.05639530000917148,
+        "decode_s": 0.5112508999882266,
+        "wall_s": 0.5677758999954676
+      }
+    },
+    {
+      "id": "Mbpp/724",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 106,
+        "completion_tokens": 508,
+        "ttft_s": 0.03968159999931231,
+        "decode_s": 0.672995599990827,
+        "wall_s": 0.7193516999977874
+      }
+    },
+    {
+      "id": "Mbpp/725",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 117,
+        "completion_tokens": 455,
+        "ttft_s": 0.05788350000511855,
+        "decode_s": 0.7284371999994619,
+        "wall_s": 0.7864532999956282
+      }
+    },
+    {
+      "id": "Mbpp/726",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 152,
+        "completion_tokens": 322,
+        "ttft_s": 0.04295570000249427,
+        "decode_s": 0.39622150000650436,
+        "wall_s": 0.4393279000069015
+      }
+    },
+    {
+      "id": "Mbpp/728",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 141,
+        "completion_tokens": 144,
+        "ttft_s": 0.0431626000063261,
+        "decode_s": 0.17210969999723602,
+        "wall_s": 0.21542040001077112
+      }
+    },
+    {
+      "id": "Mbpp/730",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 164,
+        "completion_tokens": 391,
+        "ttft_s": 0.05808940000133589,
+        "decode_s": 0.5676397999923211,
+        "wall_s": 0.6258735000010347
+      }
+    },
+    {
+      "id": "Mbpp/731",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 117,
+        "completion_tokens": 276,
+        "ttft_s": 0.05494249999173917,
+        "decode_s": 0.41225930000655353,
+        "wall_s": 0.46735869999974966
+      }
+    },
+    {
+      "id": "Mbpp/732",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 106,
+        "completion_tokens": 394,
+        "ttft_s": 0.0385546999896178,
+        "decode_s": 0.7194015999994008,
+        "wall_s": 0.7581040999939432
+      }
+    },
+    {
+      "id": "Mbpp/733",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 128,
+        "completion_tokens": 677,
+        "ttft_s": 0.03787660000671167,
+        "decode_s": 0.918809599999804,
+        "wall_s": 0.956803500012029
+      }
+    },
+    {
+      "id": "Mbpp/734",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 659,
+        "ttft_s": 0.05425479999394156,
+        "decode_s": 0.9203662000072654,
+        "wall_s": 0.974763799997163
+      }
+    },
+    {
+      "id": "Mbpp/735",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 1130,
+        "ttft_s": 0.05056829999375623,
+        "decode_s": 2.00939720000315,
+        "wall_s": 2.0601374999969266
+      }
+    },
+    {
+      "id": "Mbpp/736",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 481,
+        "ttft_s": 0.054420899992692284,
+        "decode_s": 0.7871268000017153,
+        "wall_s": 0.8417170999891823
+      }
+    },
+    {
+      "id": "Mbpp/737",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 309,
+        "ttft_s": 0.037549100001342595,
+        "decode_s": 0.5131518999987748,
+        "wall_s": 0.550905199997942
+      }
+    },
+    {
+      "id": "Mbpp/739",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 857,
+        "ttft_s": 0.05101660000218544,
+        "decode_s": 1.4648772999935318,
+        "wall_s": 1.5160757999983616
+      }
+    },
+    {
+      "id": "Mbpp/740",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 129,
+        "completion_tokens": 369,
+        "ttft_s": 0.05637919998844154,
+        "decode_s": 0.5278843000123743,
+        "wall_s": 0.5844042999960948
+      }
+    },
+    {
+      "id": "Mbpp/741",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 306,
+        "ttft_s": 0.037040800001705065,
+        "decode_s": 0.49352029999135993,
+        "wall_s": 0.5307399000012083
+      }
+    },
+    {
+      "id": "Mbpp/742",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 112,
+        "completion_tokens": 1790,
+        "ttft_s": 0.05302720000327099,
+        "decode_s": 3.467069400008768,
+        "wall_s": 3.526916600007098
+      }
+    },
+    {
+      "id": "Mbpp/743",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 152,
+        "completion_tokens": 674,
+        "ttft_s": 0.04538009999669157,
+        "decode_s": 0.9978531000087969,
+        "wall_s": 1.0433621999982279
+      }
+    },
+    {
+      "id": "Mbpp/744",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 103,
+        "completion_tokens": 138,
+        "ttft_s": 0.05365739999979269,
+        "decode_s": 0.20632899999327492,
+        "wall_s": 0.2601542999909725
+      }
+    },
+    {
+      "id": "Mbpp/745",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 147,
+        "completion_tokens": 1012,
+        "ttft_s": 0.04248319999896921,
+        "decode_s": 1.617187299998477,
+        "wall_s": 1.6665345999936108
+      }
+    },
+    {
+      "id": "Mbpp/748",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 95,
+        "completion_tokens": 802,
+        "ttft_s": 0.0530404000019189,
+        "decode_s": 1.5301849999959813,
+        "wall_s": 1.583433399995556
+      }
+    },
+    {
+      "id": "Mbpp/749",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 152,
+        "completion_tokens": 394,
+        "ttft_s": 0.042591499994159676,
+        "decode_s": 0.6116842000046745,
+        "wall_s": 0.6609350999933667
+      }
+    },
+    {
+      "id": "Mbpp/750",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 116,
+        "completion_tokens": 194,
+        "ttft_s": 0.03894419998687226,
+        "decode_s": 0.2772232000133954,
+        "wall_s": 0.31635569999343716
+      }
+    },
+    {
+      "id": "Mbpp/751",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 106,
+        "completion_tokens": 459,
+        "ttft_s": 0.03834610000194516,
+        "decode_s": 0.6578600999928312,
+        "wall_s": 0.6963516999967396
+      }
+    },
+    {
+      "id": "Mbpp/752",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 153,
+        "completion_tokens": 899,
+        "ttft_s": 0.05842680000932887,
+        "decode_s": 1.2399577999894973,
+        "wall_s": 1.2985517000051914
+      }
+    },
+    {
+      "id": "Mbpp/753",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 145,
+        "completion_tokens": 513,
+        "ttft_s": 0.06125060000340454,
+        "decode_s": 0.7423128000082215,
+        "wall_s": 0.8098199000087334
+      }
+    },
+    {
+      "id": "Mbpp/754",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 185,
+        "completion_tokens": 525,
+        "ttft_s": 0.05754819999856409,
+        "decode_s": 0.7122541999997338,
+        "wall_s": 0.7699391999922227
+      }
+    },
+    {
+      "id": "Mbpp/755",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 791,
+        "ttft_s": 0.05436049999843817,
+        "decode_s": 1.4494752000027802,
+        "wall_s": 1.5126477000012528
+      }
+    },
+    {
+      "id": "Mbpp/757",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 108,
+        "completion_tokens": 389,
+        "ttft_s": 0.05441209999844432,
+        "decode_s": 0.5561988999979803,
+        "wall_s": 0.6108072999923024
+      }
+    },
+    {
+      "id": "Mbpp/758",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 203,
+        "completion_tokens": 616,
+        "ttft_s": 0.060418499997467734,
+        "decode_s": 0.876020099996822,
+        "wall_s": 0.9365780999942217
+      }
+    },
+    {
+      "id": "Mbpp/759",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 631,
+        "ttft_s": 0.05517229999531992,
+        "decode_s": 1.0823479999962728,
+        "wall_s": 1.1376651000027778
+      }
+    },
+    {
+      "id": "Mbpp/760",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 98,
+        "completion_tokens": 242,
+        "ttft_s": 0.052049699996132404,
+        "decode_s": 0.41109310000319965,
+        "wall_s": 0.46328779999748804
+      }
+    },
+    {
+      "id": "Mbpp/762",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 107,
+        "completion_tokens": 467,
+        "ttft_s": 0.05768680000619497,
+        "decode_s": 0.7011691999941831,
+        "wall_s": 0.7590178999962518
+      }
+    },
+    {
+      "id": "Mbpp/763",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 110,
+        "completion_tokens": 557,
+        "ttft_s": 0.038884699999471195,
+        "decode_s": 0.8995356999948854,
+        "wall_s": 0.9385608000011416
+      }
+    },
+    {
+      "id": "Mbpp/764",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 235,
+        "ttft_s": 0.053960000004735775,
+        "decode_s": 0.3749394999904325,
+        "wall_s": 0.4290573000034783
+      }
+    },
+    {
+      "id": "Mbpp/765",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 98,
+        "completion_tokens": 2925,
+        "ttft_s": 0.053434700006619096,
+        "decode_s": 4.844245500004035,
+        "wall_s": 4.89783480000915
+      }
+    },
+    {
+      "id": "Mbpp/766",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 148,
+        "completion_tokens": 258,
+        "ttft_s": 0.041893800007528625,
+        "decode_s": 0.28969279999728315,
+        "wall_s": 0.3317379000072833
+      }
+    },
+    {
+      "id": "Mbpp/767",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 117,
+        "completion_tokens": 363,
+        "ttft_s": 0.055446099999244325,
+        "decode_s": 0.5505059999995865,
+        "wall_s": 0.6128715999948326
+      }
+    },
+    {
+      "id": "Mbpp/769",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 139,
+        "completion_tokens": 3050,
+        "ttft_s": 0.05644149999716319,
+        "decode_s": 6.313903500005836,
+        "wall_s": 6.37054000000353
+      }
+    },
+    {
+      "id": "Mbpp/770",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 318,
+        "ttft_s": 0.05116049999196548,
+        "decode_s": 0.4282851000025403,
+        "wall_s": 0.47958590000052936
+      }
+    },
+    {
+      "id": "Mbpp/771",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 91,
+        "completion_tokens": 753,
+        "ttft_s": 0.055315699995844625,
+        "decode_s": 1.2286871999967843,
+        "wall_s": 1.2841404999926453
+      }
+    },
+    {
+      "id": "Mbpp/772",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 269,
+        "ttft_s": 0.05308439998771064,
+        "decode_s": 0.4446479000034742,
+        "wall_s": 0.4978402999986429
+      }
+    },
+    {
+      "id": "Mbpp/773",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 115,
+        "completion_tokens": 473,
+        "ttft_s": 0.05846590000146534,
+        "decode_s": 0.7991380000021309,
+        "wall_s": 0.8578045000031125
+      }
+    },
+    {
+      "id": "Mbpp/775",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 107,
+        "completion_tokens": 309,
+        "ttft_s": 0.053703500001574866,
+        "decode_s": 0.45570219999353867,
+        "wall_s": 0.5095760999975028
+      }
+    },
+    {
+      "id": "Mbpp/777",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 109,
+        "completion_tokens": 678,
+        "ttft_s": 0.054553399997530505,
+        "decode_s": 1.1087554000114324,
+        "wall_s": 1.1634403000061866
+      }
+    },
+    {
+      "id": "Mbpp/778",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 184,
+        "completion_tokens": 318,
+        "ttft_s": 0.06003290000080597,
+        "decode_s": 0.3544603000045754,
+        "wall_s": 0.41464010000345297
+      }
+    },
+    {
+      "id": "Mbpp/780",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 157,
+        "completion_tokens": 991,
+        "ttft_s": 0.05744800000684336,
+        "decode_s": 1.2937359999923501,
+        "wall_s": 1.3601855000015348
+      }
+    },
+    {
+      "id": "Mbpp/781",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 90,
+        "completion_tokens": 495,
+        "ttft_s": 0.05155800000648014,
+        "decode_s": 0.8232583999924827,
+        "wall_s": 0.8825109000026714
+      }
+    },
+    {
+      "id": "Mbpp/782",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 1235,
+        "ttft_s": 0.05295480000495445,
+        "decode_s": 2.049153200001456,
+        "wall_s": 2.102247000002535
+      }
+    },
+    {
+      "id": "Mbpp/784",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 107,
+        "completion_tokens": 796,
+        "ttft_s": 0.05518940000911243,
+        "decode_s": 1.1774681999959284,
+        "wall_s": 1.2328008000040427
+      }
+    },
+    {
+      "id": "Mbpp/785",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 101,
+        "completion_tokens": 606,
+        "ttft_s": 0.0529097999969963,
+        "decode_s": 0.9831071000080556,
+        "wall_s": 1.036168999999063
+      }
+    },
+    {
+      "id": "Mbpp/786",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 100,
+        "completion_tokens": 800,
+        "ttft_s": 0.05558529999689199,
+        "decode_s": 1.270871000000625,
+        "wall_s": 1.3265769999998156
+      }
+    },
+    {
+      "id": "Mbpp/787",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": false,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "fail",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 674,
+        "ttft_s": 0.0518238999939058,
+        "decode_s": 1.2815850000042701,
+        "wall_s": 1.3335512000048766
+      }
+    },
+    {
+      "id": "Mbpp/788",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 104,
+        "completion_tokens": 406,
+        "ttft_s": 0.05403949999890756,
+        "decode_s": 0.8038407999993069,
+        "wall_s": 0.8580729999957839
+      }
+    },
+    {
+      "id": "Mbpp/790",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 879,
+        "ttft_s": 0.05388439999660477,
+        "decode_s": 1.654998500001966,
+        "wall_s": 1.7090606999990996
+      }
+    },
+    {
+      "id": "Mbpp/791",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 114,
+        "completion_tokens": 342,
+        "ttft_s": 0.05397310000262223,
+        "decode_s": 0.4992950000014389,
+        "wall_s": 0.5534096000046702
+      }
+    },
+    {
+      "id": "Mbpp/792",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 121,
+        "completion_tokens": 311,
+        "ttft_s": 0.053589800008921884,
+        "decode_s": 0.49369540000043344,
+        "wall_s": 0.5474203000048874
+      }
+    },
+    {
+      "id": "Mbpp/793",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 98,
+        "completion_tokens": 558,
+        "ttft_s": 0.042113800009246916,
+        "decode_s": 0.7362282999965828,
+        "wall_s": 0.7784889000031399
+      }
+    },
+    {
+      "id": "Mbpp/794",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 1475,
+        "ttft_s": 0.05364019999979064,
+        "decode_s": 3.1133257999899797,
+        "wall_s": 3.1671118999947794
+      }
+    },
+    {
+      "id": "Mbpp/796",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 111,
+        "completion_tokens": 149,
+        "ttft_s": 0.05625759999384172,
+        "decode_s": 0.20719960000133142,
+        "wall_s": 0.2635645999980625
+      }
+    },
+    {
+      "id": "Mbpp/797",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 99,
+        "completion_tokens": 401,
+        "ttft_s": 0.057823900002404116,
+        "decode_s": 0.6071909000020241,
+        "wall_s": 0.6651661000068998
+      }
+    },
+    {
+      "id": "Mbpp/798",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 94,
+        "completion_tokens": 144,
+        "ttft_s": 0.03704789999756031,
+        "decode_s": 0.20840560000215191,
+        "wall_s": 0.2455913000012515
+      }
+    },
+    {
+      "id": "Mbpp/799",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 106,
+        "completion_tokens": 457,
+        "ttft_s": 0.04017049999674782,
+        "decode_s": 0.7578891000011936,
+        "wall_s": 0.7982118999934755
+      }
+    },
+    {
+      "id": "Mbpp/800",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 92,
+        "completion_tokens": 216,
+        "ttft_s": 0.05286820000037551,
+        "decode_s": 0.31905859999824315,
+        "wall_s": 0.3720958000048995
+      }
+    },
+    {
+      "id": "Mbpp/801",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 321,
+        "ttft_s": 0.052284499994129874,
+        "decode_s": 0.4236023999983445,
+        "wall_s": 0.4760554999957094
+      }
+    },
+    {
+      "id": "Mbpp/803",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 93,
+        "completion_tokens": 570,
+        "ttft_s": 0.039160200001788326,
+        "decode_s": 0.7865985999960685,
+        "wall_s": 0.8345870999910403
+      }
+    },
+    {
+      "id": "Mbpp/804",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 96,
+        "completion_tokens": 637,
+        "ttft_s": 0.05170250000082888,
+        "decode_s": 1.080991399998311,
+        "wall_s": 1.1328986000007717
+      }
+    },
+    {
+      "id": "Mbpp/805",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 135,
+        "completion_tokens": 451,
+        "ttft_s": 0.05658459999540355,
+        "decode_s": 0.6468942000064999,
+        "wall_s": 0.7036757000023499
+      }
+    },
+    {
+      "id": "Mbpp/806",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": false,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "fail"
+      },
+      "timing": {
+        "prompt_tokens": 101,
+        "completion_tokens": 336,
+        "ttft_s": 0.04293179999513086,
+        "decode_s": 0.5169482000055723,
+        "wall_s": 0.560039300005883
+      }
+    },
+    {
+      "id": "Mbpp/807",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 97,
+        "completion_tokens": 381,
+        "ttft_s": 0.054036199988331646,
+        "decode_s": 0.5685518000100274,
+        "wall_s": 0.6227273999975296
+      }
+    },
+    {
+      "id": "Mbpp/808",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 106,
+        "completion_tokens": 294,
+        "ttft_s": 0.056438699990394525,
+        "decode_s": 0.43717089999699965,
+        "wall_s": 0.4937984999996843
+      }
+    },
+    {
+      "id": "Mbpp/809",
+      "terminal_status": "stop",
+      "attempts": 1,
+      "mbpp_pass": true,
+      "mbpp_plus_pass": true,
+      "evalplus_test_statuses": {
+        "base": "pass",
+        "plus": "pass"
+      },
+      "timing": {
+        "prompt_tokens": 113,
+        "completion_tokens": 647,
+        "ttft_s": 0.03999659999681171,
+        "decode_s": 0.9762339000008069,
+        "wall_s": 1.0163719999982277
+      }
+    }
+  ]
+}

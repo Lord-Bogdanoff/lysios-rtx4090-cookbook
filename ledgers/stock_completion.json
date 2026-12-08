@@ -1,0 +1,1323 @@
+{
+  "platform": {
+    "gpu": "RTX 4090 24 GB",
+    "os": "native Windows",
+    "context_tokens": 131072,
+    "kv": "FP8"
+  },
+  "design": "Same fixed tasks across separately recorded stock and Lysios runs. This is a comparison of served setups and workflows.",
+  "stock": {
+    "date_utc": "2026-12-05",
+    "checkpoint": "Qwen/Qwen4-35B-A3B",
+    "quantization": "Unsloth UD-IQ4_XS",
+    "runtime": "Seppia v0.5.0 with public DFlash2",
+    "temperature": 0.65,
+    "effort": "high",
+    "max_completion_tokens": 4096,
+    "reasoning_run_id": "ed60262617b3",
+    "tools_run_id": "488748fb187d",
+    "timing_ledger_sha256": "88459c16120579f5f518afc0af3fb6be5f9b255fb4c32f5db2df8abbfe773a2a",
+    "tools_ledger_sha256": "3e01fec09ea60a15e4ffa50ca81b85ae12c0920c7f6737ab69750f7f23802b40"
+  },
+  "lysios": {
+    "date_utc": "2026-12-08",
+    "checkpoint": "OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+    "quantization": "PersonneAdmin UD-IQ4_XS",
+    "runtime": "Seppia with adaptive B=16 DFlash2",
+    "profile": "lysios-131072-fp8-r13",
+    "listener_sha256": "34059ee451ef137d1bee191b365085d646cb7925090e48b91edcbf467a8fd8aa",
+    "same_request": {
+      "temperature": 0.65,
+      "effort": "high",
+      "max_completion_tokens": 4096,
+      "run_id": "145dfa2eb3eb",
+      "timing_ledger_sha256": "23adc9f0acd4e76bee8a823950f9e6759e6b22ea84922054e9649cb251f628bd"
+    },
+    "sqlite_assisted": {
+      "policy": "sqlite-direct",
+      "temperature": 0,
+      "effort": "high",
+      "max_completion_tokens": 6144,
+      "run_id": "abd34bc465cd",
+      "timing_ledger_sha256": "afc33a56131be54968dfeb9f8b3936edc9b54ce2caec9f92156a0c1bdcbe9940",
+      "sqlite_pre_execution_calls": 6
+    },
+    "tools": {
+      "run_id": "1555bdd393fa",
+      "timing_ledger_sha256": "d75885fe2eecd025727bff8f45a5d0cc48a298576bd84c343352b8285b264571"
+    },
+    "task_routed": {
+      "policy": "Use SQLite assistance if the prompt supplies a complete SQLite script. Use the matched request settings otherwise.",
+      "sqlite_cases": 6,
+      "direct_cases": 18,
+      "timing_ledger_sha256": "dc0c278c747eca1eea494c7e2bdd8b20dffe71f37db5e462be5786b36e8f6b81",
+      "runner_sha256": "5a75ce225927c823baa10aa870638a8fa76a2c611392897eda0da84aae4ba3cb"
+    }
+  },
+  "reasoning_fixture_sha256": "33ff526815ef4c8be0f2b9baaffb6309470420cf99a5d593734731277316acfc",
+  "tools_fixture_sha256": "9b7dbf4516c0c5b3ef264346cf8efd0855449dd0c42219817299453b2fccaa86",
+  "comparisons": {
+    "same_request": {
+      "stock": {
+        "attempted": 24,
+        "correct": 18,
+        "total_s": 72.714,
+        "median_s": 1.7705,
+        "correct_per_minute": 14.852710619688093,
+        "statuses": {
+          "correct": 18,
+          "incorrect": 5,
+          "token_cap": 1
+        }
+      },
+      "lysios": {
+        "attempted": 24,
+        "correct": 17,
+        "total_s": 44.06,
+        "median_s": 1.3824999999999998,
+        "correct_per_minute": 23.15024965955515,
+        "statuses": {
+          "correct": 17,
+          "incorrect": 5,
+          "token_cap": 1,
+          "format_error": 1
+        }
+      },
+      "paired_outcomes": {
+        "both_correct": 15,
+        "neither_correct": 4,
+        "lysios_only": 2,
+        "stock_only": 3
+      },
+      "time_ratio_stock_over_lysios": 1.6503404448479346,
+      "fraction_less_time": 0.39406441675605797,
+      "both_correct_total_s": {
+        "stock": 30.323,
+        "lysios": 18.185
+      }
+    },
+    "sqlite_assisted": {
+      "stock": {
+        "attempted": 24,
+        "correct": 18,
+        "total_s": 72.714,
+        "median_s": 1.7705,
+        "correct_per_minute": 14.852710619688093,
+        "statuses": {
+          "correct": 18,
+          "incorrect": 5,
+          "token_cap": 1
+        }
+      },
+      "lysios": {
+        "attempted": 24,
+        "correct": 21,
+        "total_s": 61.73199999998906,
+        "median_s": 1.7029999999940628,
+        "correct_per_minute": 20.410808008815902,
+        "statuses": {
+          "correct": 21,
+          "incorrect": 3
+        }
+      },
+      "paired_outcomes": {
+        "both_correct": 18,
+        "lysios_only": 3,
+        "neither_correct": 3
+      },
+      "time_ratio_stock_over_lysios": 1.1778980107563806,
+      "fraction_less_time": 0.15103006298664556,
+      "both_correct_total_s": {
+        "stock": 45.503,
+        "lysios": 41.513999999981024
+      }
+    },
+    "tools_with_final_repair": {
+      "stock": {
+        "attempted": 16,
+        "correct": 12,
+        "total_s": 13.638,
+        "median_s": 0.8085,
+        "correct_per_minute": 52.79366476022877,
+        "statuses": {
+          "correct": 12,
+          "format_error": 4
+        }
+      },
+      "lysios": {
+        "attempted": 16,
+        "correct": 11,
+        "total_s": 13.108,
+        "median_s": 0.625,
+        "correct_per_minute": 50.3509307293256,
+        "statuses": {
+          "correct": 11,
+          "format_error": 5
+        }
+      },
+      "paired_outcomes": {
+        "both_correct": 9,
+        "lysios_only": 2,
+        "neither_correct": 2,
+        "stock_only": 3
+      },
+      "time_ratio_stock_over_lysios": 1.040433323161428,
+      "fraction_less_time": 0.03886200322627942,
+      "both_correct_total_s": {
+        "stock": 5.25,
+        "lysios": 4.827
+      }
+    },
+    "task_routed": {
+      "stock": {
+        "attempted": 24,
+        "correct": 18,
+        "total_s": 72.714,
+        "median_s": 1.7705,
+        "correct_per_minute": 14.852710619688093,
+        "statuses": {
+          "correct": 18,
+          "incorrect": 5,
+          "token_cap": 1
+        }
+      },
+      "lysios": {
+        "attempted": 24,
+        "correct": 21,
+        "total_s": 44.04118949997064,
+        "median_s": 1.529628500000399,
+        "correct_per_minute": 28.609581491908614,
+        "statuses": {
+          "correct": 21,
+          "incorrect": 3
+        }
+      },
+      "paired_outcomes": {
+        "both_correct": 17,
+        "lysios_only": 4,
+        "neither_correct": 2,
+        "stock_only": 1
+      },
+      "time_ratio_stock_over_lysios": 1.6510453242878118,
+      "fraction_less_time": 0.39432310834267625,
+      "both_correct_total_s": {
+        "stock": 42.883,
+        "lysios": 24.460644999984652
+      }
+    }
+  },
+  "cases": {
+    "reasoning": {
+      "stock": [
+        {
+          "task": "heldout_largest_remainder",
+          "category": "math",
+          "seed": 613729499,
+          "correct": true,
+          "wall_s": 1.406,
+          "status": "correct",
+          "completion_tokens": 359
+        },
+        {
+          "task": "sqlite_nocase_cleanup",
+          "category": "sql",
+          "seed": 613729500,
+          "correct": false,
+          "wall_s": 1.829,
+          "status": "incorrect",
+          "completion_tokens": 495
+        },
+        {
+          "task": "heldout_python_mapping_order",
+          "category": "code",
+          "seed": 613729501,
+          "correct": true,
+          "wall_s": 1.712,
+          "status": "correct",
+          "completion_tokens": 668
+        },
+        {
+          "task": "heldout_tool_call_binding",
+          "category": "tool",
+          "seed": 613729502,
+          "correct": true,
+          "wall_s": 0.759,
+          "status": "correct",
+          "completion_tokens": 192
+        },
+        {
+          "task": "heldout_lattice_polygon",
+          "category": "math",
+          "seed": 613729503,
+          "correct": false,
+          "wall_s": 4.472,
+          "status": "incorrect",
+          "completion_tokens": 1803
+        },
+        {
+          "task": "sqlite_affinity_integrity",
+          "category": "sql",
+          "seed": 613729504,
+          "correct": false,
+          "wall_s": 15.646,
+          "status": "token_cap",
+          "completion_tokens": 4096
+        },
+        {
+          "task": "heldout_python_slice_assignment",
+          "category": "code",
+          "seed": 613729505,
+          "correct": true,
+          "wall_s": 2.62,
+          "status": "correct",
+          "completion_tokens": 1106
+        },
+        {
+          "task": "heldout_tool_dry_run_diff",
+          "category": "tool",
+          "seed": 613729506,
+          "correct": true,
+          "wall_s": 1.671,
+          "status": "correct",
+          "completion_tokens": 643
+        },
+        {
+          "task": "heldout_stopped_dice_total",
+          "category": "math",
+          "seed": 613729507,
+          "correct": true,
+          "wall_s": 10.618,
+          "status": "correct",
+          "completion_tokens": 3694
+        },
+        {
+          "task": "sqlite_recursive_parts",
+          "category": "sql",
+          "seed": 613729508,
+          "correct": true,
+          "wall_s": 3.526,
+          "status": "correct",
+          "completion_tokens": 1196
+        },
+        {
+          "task": "heldout_python_diamond_dispatch",
+          "category": "code",
+          "seed": 613729509,
+          "correct": true,
+          "wall_s": 3.124,
+          "status": "correct",
+          "completion_tokens": 900
+        },
+        {
+          "task": "heldout_tool_cursor_revisions",
+          "category": "tool",
+          "seed": 613729510,
+          "correct": true,
+          "wall_s": 1.612,
+          "status": "correct",
+          "completion_tokens": 501
+        },
+        {
+          "task": "heldout_borda_pairwise",
+          "category": "math",
+          "seed": 613729511,
+          "correct": true,
+          "wall_s": 4.515,
+          "status": "correct",
+          "completion_tokens": 2209
+        },
+        {
+          "task": "sqlite_distinct_group_concat",
+          "category": "sql",
+          "seed": 613729512,
+          "correct": false,
+          "wall_s": 1.462,
+          "status": "incorrect",
+          "completion_tokens": 345
+        },
+        {
+          "task": "heldout_python_generator_dialogue",
+          "category": "code",
+          "seed": 613729513,
+          "correct": true,
+          "wall_s": 1.189,
+          "status": "correct",
+          "completion_tokens": 442
+        },
+        {
+          "task": "heldout_tool_path_allowlist",
+          "category": "tool",
+          "seed": 613729514,
+          "correct": true,
+          "wall_s": 1.577,
+          "status": "correct",
+          "completion_tokens": 407
+        },
+        {
+          "task": "heldout_clock_exact_angles",
+          "category": "math",
+          "seed": 613729515,
+          "correct": true,
+          "wall_s": 2.027,
+          "status": "correct",
+          "completion_tokens": 937
+        },
+        {
+          "task": "sqlite_savepoint_audit",
+          "category": "sql",
+          "seed": 613729516,
+          "correct": false,
+          "wall_s": 1.144,
+          "status": "incorrect",
+          "completion_tokens": 432
+        },
+        {
+          "task": "heldout_python_binary_tool_record",
+          "category": "code",
+          "seed": 613729517,
+          "correct": true,
+          "wall_s": 3.959,
+          "status": "correct",
+          "completion_tokens": 991
+        },
+        {
+          "task": "heldout_tool_exit_code_triage",
+          "category": "tool",
+          "seed": 613729518,
+          "correct": true,
+          "wall_s": 0.695,
+          "status": "correct",
+          "completion_tokens": 148
+        },
+        {
+          "task": "heldout_tank_linear_flow",
+          "category": "math",
+          "seed": 613729519,
+          "correct": true,
+          "wall_s": 2.766,
+          "status": "correct",
+          "completion_tokens": 1291
+        },
+        {
+          "task": "sqlite_upsert_checkpoint",
+          "category": "sql",
+          "seed": 613729520,
+          "correct": true,
+          "wall_s": 1.036,
+          "status": "correct",
+          "completion_tokens": 325
+        },
+        {
+          "task": "heldout_python_counter_reconciliation",
+          "category": "code",
+          "seed": 613729521,
+          "correct": false,
+          "wall_s": 2.658,
+          "status": "incorrect",
+          "completion_tokens": 1162
+        },
+        {
+          "task": "heldout_tool_csv_quoted_rows",
+          "category": "tool",
+          "seed": 613729522,
+          "correct": true,
+          "wall_s": 0.691,
+          "status": "correct",
+          "completion_tokens": 223
+        }
+      ],
+      "lysios_same_request": [
+        {
+          "task": "heldout_largest_remainder",
+          "category": "math",
+          "seed": 613729499,
+          "correct": true,
+          "wall_s": 0.437,
+          "status": "correct",
+          "completion_tokens": 284
+        },
+        {
+          "task": "sqlite_nocase_cleanup",
+          "category": "sql",
+          "seed": 613729500,
+          "correct": false,
+          "wall_s": 0.922,
+          "status": "incorrect",
+          "completion_tokens": 515
+        },
+        {
+          "task": "heldout_python_mapping_order",
+          "category": "code",
+          "seed": 613729501,
+          "correct": true,
+          "wall_s": 0.985,
+          "status": "correct",
+          "completion_tokens": 622
+        },
+        {
+          "task": "heldout_tool_call_binding",
+          "category": "tool",
+          "seed": 613729502,
+          "correct": true,
+          "wall_s": 0.421,
+          "status": "correct",
+          "completion_tokens": 187
+        },
+        {
+          "task": "heldout_lattice_polygon",
+          "category": "math",
+          "seed": 613729503,
+          "correct": true,
+          "wall_s": 1.922,
+          "status": "correct",
+          "completion_tokens": 1354
+        },
+        {
+          "task": "sqlite_affinity_integrity",
+          "category": "sql",
+          "seed": 613729504,
+          "correct": false,
+          "wall_s": 5.25,
+          "status": "incorrect",
+          "completion_tokens": 2045
+        },
+        {
+          "task": "heldout_python_slice_assignment",
+          "category": "code",
+          "seed": 613729505,
+          "correct": true,
+          "wall_s": 1.531,
+          "status": "correct",
+          "completion_tokens": 954
+        },
+        {
+          "task": "heldout_tool_dry_run_diff",
+          "category": "tool",
+          "seed": 613729506,
+          "correct": true,
+          "wall_s": 1.39,
+          "status": "correct",
+          "completion_tokens": 752
+        },
+        {
+          "task": "heldout_stopped_dice_total",
+          "category": "math",
+          "seed": 613729507,
+          "correct": false,
+          "wall_s": 9.875,
+          "status": "token_cap",
+          "completion_tokens": 4096
+        },
+        {
+          "task": "sqlite_recursive_parts",
+          "category": "sql",
+          "seed": 613729508,
+          "correct": false,
+          "wall_s": 1.375,
+          "status": "incorrect",
+          "completion_tokens": 872
+        },
+        {
+          "task": "heldout_python_diamond_dispatch",
+          "category": "code",
+          "seed": 613729509,
+          "correct": true,
+          "wall_s": 1.485,
+          "status": "correct",
+          "completion_tokens": 748
+        },
+        {
+          "task": "heldout_tool_cursor_revisions",
+          "category": "tool",
+          "seed": 613729510,
+          "correct": true,
+          "wall_s": 0.859,
+          "status": "correct",
+          "completion_tokens": 454
+        },
+        {
+          "task": "heldout_borda_pairwise",
+          "category": "math",
+          "seed": 613729511,
+          "correct": true,
+          "wall_s": 2.719,
+          "status": "correct",
+          "completion_tokens": 1683
+        },
+        {
+          "task": "sqlite_distinct_group_concat",
+          "category": "sql",
+          "seed": 613729512,
+          "correct": false,
+          "wall_s": 0.953,
+          "status": "format_error",
+          "completion_tokens": 394
+        },
+        {
+          "task": "heldout_python_generator_dialogue",
+          "category": "code",
+          "seed": 613729513,
+          "correct": true,
+          "wall_s": 0.891,
+          "status": "correct",
+          "completion_tokens": 510
+        },
+        {
+          "task": "heldout_tool_path_allowlist",
+          "category": "tool",
+          "seed": 613729514,
+          "correct": true,
+          "wall_s": 1.406,
+          "status": "correct",
+          "completion_tokens": 765
+        },
+        {
+          "task": "heldout_clock_exact_angles",
+          "category": "math",
+          "seed": 613729515,
+          "correct": true,
+          "wall_s": 1.515,
+          "status": "correct",
+          "completion_tokens": 969
+        },
+        {
+          "task": "sqlite_savepoint_audit",
+          "category": "sql",
+          "seed": 613729516,
+          "correct": false,
+          "wall_s": 1.047,
+          "status": "incorrect",
+          "completion_tokens": 507
+        },
+        {
+          "task": "heldout_python_binary_tool_record",
+          "category": "code",
+          "seed": 613729517,
+          "correct": true,
+          "wall_s": 1.375,
+          "status": "correct",
+          "completion_tokens": 890
+        },
+        {
+          "task": "heldout_tool_exit_code_triage",
+          "category": "tool",
+          "seed": 613729518,
+          "correct": true,
+          "wall_s": 0.422,
+          "status": "correct",
+          "completion_tokens": 179
+        },
+        {
+          "task": "heldout_tank_linear_flow",
+          "category": "math",
+          "seed": 613729519,
+          "correct": true,
+          "wall_s": 2.343,
+          "status": "correct",
+          "completion_tokens": 1539
+        },
+        {
+          "task": "sqlite_upsert_checkpoint",
+          "category": "sql",
+          "seed": 613729520,
+          "correct": false,
+          "wall_s": 1.641,
+          "status": "incorrect",
+          "completion_tokens": 951
+        },
+        {
+          "task": "heldout_python_counter_reconciliation",
+          "category": "code",
+          "seed": 613729521,
+          "correct": true,
+          "wall_s": 2.89,
+          "status": "correct",
+          "completion_tokens": 1735
+        },
+        {
+          "task": "heldout_tool_csv_quoted_rows",
+          "category": "tool",
+          "seed": 613729522,
+          "correct": true,
+          "wall_s": 0.406,
+          "status": "correct",
+          "completion_tokens": 234
+        }
+      ],
+      "lysios_sqlite_assisted": [
+        {
+          "task": "heldout_largest_remainder",
+          "category": "math",
+          "seed": 613729499,
+          "correct": true,
+          "wall_s": 0.9680000000080327,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_nocase_cleanup",
+          "category": "sql",
+          "seed": 613729500,
+          "correct": true,
+          "wall_s": 0.9689999999973224,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_python_mapping_order",
+          "category": "code",
+          "seed": 613729501,
+          "correct": true,
+          "wall_s": 1.062999999994645,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_call_binding",
+          "category": "tool",
+          "seed": 613729502,
+          "correct": true,
+          "wall_s": 0.45300000000861473,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_lattice_polygon",
+          "category": "math",
+          "seed": 613729503,
+          "correct": true,
+          "wall_s": 3.7340000000112923,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_affinity_integrity",
+          "category": "sql",
+          "seed": 613729504,
+          "correct": false,
+          "wall_s": 3.672000000005937,
+          "status": "incorrect"
+        },
+        {
+          "task": "heldout_python_slice_assignment",
+          "category": "code",
+          "seed": 613729505,
+          "correct": true,
+          "wall_s": 2.186999999990803,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_dry_run_diff",
+          "category": "tool",
+          "seed": 613729506,
+          "correct": true,
+          "wall_s": 1.0,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_stopped_dice_total",
+          "category": "math",
+          "seed": 613729507,
+          "correct": true,
+          "wall_s": 12.671000000002095,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_recursive_parts",
+          "category": "sql",
+          "seed": 613729508,
+          "correct": true,
+          "wall_s": 1.7189999999973224,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_python_diamond_dispatch",
+          "category": "code",
+          "seed": 613729509,
+          "correct": true,
+          "wall_s": 1.6869999999908032,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_cursor_revisions",
+          "category": "tool",
+          "seed": 613729510,
+          "correct": true,
+          "wall_s": 1.062000000005355,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_borda_pairwise",
+          "category": "math",
+          "seed": 613729511,
+          "correct": true,
+          "wall_s": 3.4839999999967404,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_distinct_group_concat",
+          "category": "sql",
+          "seed": 613729512,
+          "correct": false,
+          "wall_s": 0.7029999999940628,
+          "status": "incorrect"
+        },
+        {
+          "task": "heldout_python_generator_dialogue",
+          "category": "code",
+          "seed": 613729513,
+          "correct": true,
+          "wall_s": 0.8899999999994179,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_path_allowlist",
+          "category": "tool",
+          "seed": 613729514,
+          "correct": true,
+          "wall_s": 1.7809999999881256,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_clock_exact_angles",
+          "category": "math",
+          "seed": 613729515,
+          "correct": true,
+          "wall_s": 5.51600000000326,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_savepoint_audit",
+          "category": "sql",
+          "seed": 613729516,
+          "correct": true,
+          "wall_s": 8.25,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_python_binary_tool_record",
+          "category": "code",
+          "seed": 613729517,
+          "correct": true,
+          "wall_s": 1.937999999994645,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_exit_code_triage",
+          "category": "tool",
+          "seed": 613729518,
+          "correct": true,
+          "wall_s": 0.7350000000005821,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tank_linear_flow",
+          "category": "math",
+          "seed": 613729519,
+          "correct": true,
+          "wall_s": 2.2660000000032596,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_upsert_checkpoint",
+          "category": "sql",
+          "seed": 613729520,
+          "correct": true,
+          "wall_s": 1.6089999999967404,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_python_counter_reconciliation",
+          "category": "code",
+          "seed": 613729521,
+          "correct": false,
+          "wall_s": 2.889999999999418,
+          "status": "incorrect"
+        },
+        {
+          "task": "heldout_tool_csv_quoted_rows",
+          "category": "tool",
+          "seed": 613729522,
+          "correct": true,
+          "wall_s": 0.4850000000005821,
+          "status": "correct"
+        }
+      ],
+      "lysios_routed": [
+        {
+          "task": "heldout_largest_remainder",
+          "category": "math",
+          "seed": 613729499,
+          "route": "direct",
+          "wall_s": 0.778960299998289,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_nocase_cleanup",
+          "category": "sql",
+          "seed": 613729500,
+          "route": "sqlite",
+          "wall_s": 0.9568315999931656,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_python_mapping_order",
+          "category": "code",
+          "seed": 613729501,
+          "route": "direct",
+          "wall_s": 0.6904665000038221,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_call_binding",
+          "category": "tool",
+          "seed": 613729502,
+          "route": "direct",
+          "wall_s": 0.389791099994909,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_lattice_polygon",
+          "category": "math",
+          "seed": 613729503,
+          "route": "direct",
+          "wall_s": 1.911739099989063,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_affinity_integrity",
+          "category": "sql",
+          "seed": 613729504,
+          "route": "sqlite",
+          "wall_s": 3.6675746999972034,
+          "correct": false,
+          "status": "incorrect"
+        },
+        {
+          "task": "heldout_python_slice_assignment",
+          "category": "code",
+          "seed": 613729505,
+          "route": "direct",
+          "wall_s": 1.7547459000052186,
+          "correct": false,
+          "status": "incorrect"
+        },
+        {
+          "task": "heldout_tool_dry_run_diff",
+          "category": "tool",
+          "seed": 613729506,
+          "route": "direct",
+          "wall_s": 0.846727899988764,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_stopped_dice_total",
+          "category": "math",
+          "seed": 613729507,
+          "route": "direct",
+          "wall_s": 5.226695600009407,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_recursive_parts",
+          "category": "sql",
+          "seed": 613729508,
+          "route": "sqlite",
+          "wall_s": 1.7325906999903964,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_python_diamond_dispatch",
+          "category": "code",
+          "seed": 613729509,
+          "route": "direct",
+          "wall_s": 1.6016298000031384,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_cursor_revisions",
+          "category": "tool",
+          "seed": 613729510,
+          "route": "direct",
+          "wall_s": 0.9831184999929974,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_borda_pairwise",
+          "category": "math",
+          "seed": 613729511,
+          "route": "direct",
+          "wall_s": 2.1955930999974953,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_distinct_group_concat",
+          "category": "sql",
+          "seed": 613729512,
+          "route": "sqlite",
+          "wall_s": 0.7054824999941047,
+          "correct": false,
+          "status": "incorrect"
+        },
+        {
+          "task": "heldout_python_generator_dialogue",
+          "category": "code",
+          "seed": 613729513,
+          "route": "direct",
+          "wall_s": 0.9373667000036221,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_path_allowlist",
+          "category": "tool",
+          "seed": 613729514,
+          "route": "direct",
+          "wall_s": 1.663135400012834,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_clock_exact_angles",
+          "category": "math",
+          "seed": 613729515,
+          "route": "direct",
+          "wall_s": 1.4576271999976598,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_savepoint_audit",
+          "category": "sql",
+          "seed": 613729516,
+          "route": "sqlite",
+          "wall_s": 8.160923500006902,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_python_binary_tool_record",
+          "category": "code",
+          "seed": 613729517,
+          "route": "direct",
+          "wall_s": 1.3471672999876318,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_exit_code_triage",
+          "category": "tool",
+          "seed": 613729518,
+          "route": "direct",
+          "wall_s": 0.40095779999683145,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tank_linear_flow",
+          "category": "math",
+          "seed": 613729519,
+          "route": "direct",
+          "wall_s": 2.179811100009829,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "sqlite_upsert_checkpoint",
+          "category": "sql",
+          "seed": 613729520,
+          "route": "sqlite",
+          "wall_s": 1.6043353999993997,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_python_counter_reconciliation",
+          "category": "code",
+          "seed": 613729521,
+          "route": "direct",
+          "wall_s": 2.4232472000003327,
+          "correct": true,
+          "status": "correct"
+        },
+        {
+          "task": "heldout_tool_csv_quoted_rows",
+          "category": "tool",
+          "seed": 613729522,
+          "route": "direct",
+          "wall_s": 0.4246705999976257,
+          "correct": true,
+          "status": "correct"
+        }
+      ]
+    },
+    "tools": {
+      "stock_with_final_repair": [
+        {
+          "task": "heldout_tool_batch_balance/pass1",
+          "seed": 20261215,
+          "correct": true,
+          "wall_s": 0.484,
+          "status": "correct",
+          "completion_tokens": 175
+        },
+        {
+          "task": "heldout_tool_batch_balance/pass2",
+          "seed": 20261215,
+          "correct": true,
+          "wall_s": 0.483,
+          "status": "correct",
+          "completion_tokens": 175
+        },
+        {
+          "task": "heldout_tool_dispatch_seal/pass1",
+          "seed": 20261205,
+          "correct": true,
+          "wall_s": 0.697,
+          "status": "correct",
+          "completion_tokens": 322
+        },
+        {
+          "task": "heldout_tool_dispatch_seal/pass2",
+          "seed": 20261205,
+          "correct": true,
+          "wall_s": 0.696,
+          "status": "correct",
+          "completion_tokens": 322
+        },
+        {
+          "task": "heldout_tool_find_paginated_label/pass1",
+          "seed": 20261255,
+          "correct": false,
+          "wall_s": 1.145,
+          "status": "format_error",
+          "completion_tokens": 433
+        },
+        {
+          "task": "heldout_tool_find_paginated_label/pass2",
+          "seed": 20261255,
+          "correct": false,
+          "wall_s": 1.145,
+          "status": "format_error",
+          "completion_tokens": 433
+        },
+        {
+          "task": "heldout_tool_qualified_quote/pass1",
+          "seed": 20261245,
+          "correct": true,
+          "wall_s": 0.92,
+          "status": "correct",
+          "completion_tokens": 373
+        },
+        {
+          "task": "heldout_tool_qualified_quote/pass2",
+          "seed": 20261245,
+          "correct": true,
+          "wall_s": 0.922,
+          "status": "correct",
+          "completion_tokens": 373
+        },
+        {
+          "task": "heldout_tool_reading_conversion/pass1",
+          "seed": 20261265,
+          "correct": false,
+          "wall_s": 1.075,
+          "status": "format_error",
+          "completion_tokens": 549
+        },
+        {
+          "task": "heldout_tool_reading_conversion/pass2",
+          "seed": 20261265,
+          "correct": false,
+          "wall_s": 1.056,
+          "status": "format_error",
+          "completion_tokens": 549
+        },
+        {
+          "task": "heldout_tool_receipt_split/pass1",
+          "seed": 20261235,
+          "correct": true,
+          "wall_s": 1.523,
+          "status": "correct",
+          "completion_tokens": 756
+        },
+        {
+          "task": "heldout_tool_receipt_split/pass2",
+          "seed": 20261235,
+          "correct": true,
+          "wall_s": 1.522,
+          "status": "correct",
+          "completion_tokens": 756
+        },
+        {
+          "task": "heldout_tool_revision_manifest/pass1",
+          "seed": 20261225,
+          "correct": true,
+          "wall_s": 0.408,
+          "status": "correct",
+          "completion_tokens": 130
+        },
+        {
+          "task": "heldout_tool_revision_manifest/pass2",
+          "seed": 20261225,
+          "correct": true,
+          "wall_s": 0.408,
+          "status": "correct",
+          "completion_tokens": 130
+        },
+        {
+          "task": "heldout_tool_verified_fallback/pass1",
+          "seed": 20261275,
+          "correct": true,
+          "wall_s": 0.576,
+          "status": "correct",
+          "completion_tokens": 212
+        },
+        {
+          "task": "heldout_tool_verified_fallback/pass2",
+          "seed": 20261275,
+          "correct": true,
+          "wall_s": 0.578,
+          "status": "correct",
+          "completion_tokens": 212
+        }
+      ],
+      "lysios_with_final_repair": [
+        {
+          "task": "heldout_tool_batch_balance/pass1",
+          "seed": 20261215,
+          "correct": true,
+          "wall_s": 0.625,
+          "status": "correct",
+          "completion_tokens": 226
+        },
+        {
+          "task": "heldout_tool_batch_balance/pass2",
+          "seed": 20261215,
+          "correct": true,
+          "wall_s": 0.593,
+          "status": "correct",
+          "completion_tokens": 226
+        },
+        {
+          "task": "heldout_tool_dispatch_seal/pass1",
+          "seed": 20261205,
+          "correct": true,
+          "wall_s": 0.484,
+          "status": "correct",
+          "completion_tokens": 192
+        },
+        {
+          "task": "heldout_tool_dispatch_seal/pass2",
+          "seed": 20261205,
+          "correct": true,
+          "wall_s": 0.563,
+          "status": "correct",
+          "completion_tokens": 216
+        },
+        {
+          "task": "heldout_tool_find_paginated_label/pass1",
+          "seed": 20261255,
+          "correct": true,
+          "wall_s": 0.891,
+          "status": "correct",
+          "completion_tokens": 326
+        },
+        {
+          "task": "heldout_tool_find_paginated_label/pass2",
+          "seed": 20261255,
+          "correct": false,
+          "wall_s": 1.531,
+          "status": "format_error",
+          "completion_tokens": 628
+        },
+        {
+          "task": "heldout_tool_qualified_quote/pass1",
+          "seed": 20261245,
+          "correct": true,
+          "wall_s": 0.437,
+          "status": "correct",
+          "completion_tokens": 173
+        },
+        {
+          "task": "heldout_tool_qualified_quote/pass2",
+          "seed": 20261245,
+          "correct": false,
+          "wall_s": 0.922,
+          "status": "format_error",
+          "completion_tokens": 402
+        },
+        {
+          "task": "heldout_tool_reading_conversion/pass1",
+          "seed": 20261265,
+          "correct": false,
+          "wall_s": 1.922,
+          "status": "format_error",
+          "completion_tokens": 1028
+        },
+        {
+          "task": "heldout_tool_reading_conversion/pass2",
+          "seed": 20261265,
+          "correct": true,
+          "wall_s": 0.75,
+          "status": "correct",
+          "completion_tokens": 343
+        },
+        {
+          "task": "heldout_tool_receipt_split/pass1",
+          "seed": 20261235,
+          "correct": false,
+          "wall_s": 1.031,
+          "status": "format_error",
+          "completion_tokens": 490
+        },
+        {
+          "task": "heldout_tool_receipt_split/pass2",
+          "seed": 20261235,
+          "correct": false,
+          "wall_s": 1.234,
+          "status": "format_error",
+          "completion_tokens": 592
+        },
+        {
+          "task": "heldout_tool_revision_manifest/pass1",
+          "seed": 20261225,
+          "correct": true,
+          "wall_s": 0.453,
+          "status": "correct",
+          "completion_tokens": 137
+        },
+        {
+          "task": "heldout_tool_revision_manifest/pass2",
+          "seed": 20261225,
+          "correct": true,
+          "wall_s": 0.438,
+          "status": "correct",
+          "completion_tokens": 135
+        },
+        {
+          "task": "heldout_tool_verified_fallback/pass1",
+          "seed": 20261275,
+          "correct": true,
+          "wall_s": 0.625,
+          "status": "correct",
+          "completion_tokens": 204
+        },
+        {
+          "task": "heldout_tool_verified_fallback/pass2",
+          "seed": 20261275,
+          "correct": true,
+          "wall_s": 0.609,
+          "status": "correct",
+          "completion_tokens": 204
+        }
+      ]
+    }
+  }
+}

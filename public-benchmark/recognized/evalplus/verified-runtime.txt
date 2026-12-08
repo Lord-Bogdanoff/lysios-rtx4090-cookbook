@@ -1,0 +1,10 @@
+Host ABI: Linux x86_64
+uv dependency staging: 0.11.19
+bubblewrap: 0.9.0
+libc6: 2.39-0ubuntu8.12
+libpython3.12-minimal: 3.12.3-1ubuntu0.18
+libpython3.12-stdlib: 3.12.3-1ubuntu0.18
+libseccomp2: 2.5.5-1ubuntu3.1
+python3.12-minimal: 3.12.3-1ubuntu0.18
+CPython executable SHA-256: 6aadb2fdb67d93edade833a074619e6be6b060d25ef47b0cebb6f0aa952bd410
+bubblewrap executable SHA-256: e318903862396f96de3df57264e0158682b952fd3fb53ac23d876413e7b30f71

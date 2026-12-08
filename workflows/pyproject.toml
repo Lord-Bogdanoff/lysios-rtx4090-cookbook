@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen4-cookbook"
+version = "0.1.0"
+description = "Zero-dependency opt-in verified test-time compute workflows for Qwen4-35B-A3B and OpenAI-compatible local LLM servers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["qwen4_cookbook*"]

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-08",
+  "humaneval": {
+    "total": 164,
+    "decode_tok_s": 748.0506165755853,
+    "end_to_end_tok_s": 662.0512991726839,
+    "base_passed": 154,
+    "plus_passed": 147
+  },
+  "mbpp": {
+    "total": 378,
+    "decode_tok_s": 649.0481962140757,
+    "end_to_end_tok_s": 597.225703678134,
+    "base_passed": 356,
+    "plus_passed": 283
+  },
+  "math500": {
+    "total": 500,
+    "decode_tok_s": 711.5285800520788,
+    "end_to_end_tok_s": 665.5418603738855,
+    "correct": 484
+  },
+  "stock_comparison": {
+    "title": "24 synthetic tasks in math, Python, SQL and tool reasoning",
+    "scope": "Same questions and RTX 4090. Stock run Dec 5. Lysios run Dec 8 used SQLite assist on six questions.",
+    "baseline_label": "Stock Qwen4 + DFlash2",
+    "improved_label": "Optimized Lysios workflow",
+    "baseline_s": 72.714,
+    "improved_s": 44.04118949997064,
+    "baseline_passed": 18,
+    "improved_passed": 21,
+    "total": 24
+  }
+}
